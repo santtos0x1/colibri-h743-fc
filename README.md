@@ -1,4 +1,4 @@
-# Colibri H743 Flight Controller (`colibri-h743-fc`)
+# Colibri H743 Flight Controller
 
 Hardware design for the **Colibri H743**, a custom 4-layer Unmanned Aerial Vehicle (UAV) flight controller built around the **STM32H743VIT6** microcontroller.
 

@@ -7603,7 +7603,7 @@
 	)
 	(text "Connectors"
 		(exclude_from_sim no)
-		(at 391.414 66.294 0)
+		(at 391.414 66.04 0)
 		(effects
 			(font
 				(size 3 3)
@@ -9184,6 +9184,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 146.05) (xy 232.41 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a51d935-2fee-40cc-a0bd-210451548a3a")
+	)
+	(wire
+		(pts
 			(xy 369.57 128.27) (xy 370.84 128.27)
 		)
 		(stroke
@@ -9634,7 +9644,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 146.05) (xy 232.41 147.32)
+			(xy 233.68 146.05) (xy 232.41 146.05)
 		)
 		(stroke
 			(width 0)
@@ -10779,7 +10789,7 @@
 		(uuid "27146760-006f-4e55-b29c-10f2b601c956")
 	)
 	(label "USB_DP_MCU"
-		(at 104.14 226.06 270)
+		(at 104.14 228.6 270)
 		(effects
 			(font
 				(size 1 1)
@@ -10838,7 +10848,7 @@
 		(uuid "2b57dd9d-330d-4204-934d-ea2b7b97bda8")
 	)
 	(label "USB_DP"
-		(at 104.14 215.9 180)
+		(at 104.14 218.44 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11210,7 +11220,7 @@
 		(uuid "5a72080d-c1c5-4590-bce6-92425ee6adef")
 	)
 	(label "USB_VBUS"
-		(at 111.76 220.98 0)
+		(at 111.76 223.52 0)
 		(effects
 			(font
 				(size 1 1)
@@ -11808,7 +11818,7 @@
 		(uuid "bde5f5f1-42c7-4485-9948-35d02d47b0d8")
 	)
 	(label "USB_DM"
-		(at 106.68 215.9 0)
+		(at 106.68 218.44 0)
 		(effects
 			(font
 				(size 1 1)
@@ -12096,7 +12106,7 @@
 		(uuid "e65dd975-766c-4bff-91b7-9f13d56dda37")
 	)
 	(label "USB_DM_MCU"
-		(at 106.68 226.06 270)
+		(at 106.68 228.6 270)
 		(effects
 			(font
 				(size 1 1)
@@ -12301,7 +12311,7 @@
 	(rule_area
 		(polyline
 			(pts
-				(xy 262.89 62.23) (xy 405.13 62.23) (xy 405.13 106.68) (xy 262.89 106.68)
+				(xy 127 15.24) (xy 261.62 15.24) (xy 261.62 251.46) (xy 127 251.46)
 			)
 			(stroke
 				(width 0)
@@ -12310,82 +12320,7 @@
 			(fill
 				(type none)
 			)
-			(uuid 038863e5-41b7-4174-8d9f-c4b87c534185)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 344.17 180.34) (xy 344.17 251.46) (xy 405.13 251.46) (xy 405.13 180.34)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 03e3cf04-c10b-4c8b-8071-1022d7f6f8b5)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 15.24 251.46) (xy 125.73 251.46) (xy 125.73 193.04) (xy 15.24 193.04) (xy 15.24 196.85) (xy 15.24 198.755)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 0659ce2a-45ea-4ef3-852f-5b42b9228e54)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 262.89 180.34) (xy 262.89 251.46) (xy 342.9 251.46) (xy 342.9 180.34)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 0b0f4f7d-84e3-4a7d-86b1-c9b06a6c6180)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 262.89 15.24) (xy 262.89 60.96) (xy 264.16 60.96) (xy 405.13 60.96) (xy 405.13 15.24)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 15668733-16cd-4f94-acef-4072c300f048)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 262.89 107.95) (xy 405.13 107.95) (xy 405.13 179.07) (xy 262.89 179.07)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 15ba709e-c8a7-4412-8b86-d7f4e84e04b6)
+			(uuid 0567498a-9978-4811-b3bb-1a025f9502e6)
 		)
 	)
 	(rule_area
@@ -12400,7 +12335,67 @@
 			(fill
 				(type none)
 			)
-			(uuid 51668a96-f35b-4c7b-b0d6-329776564343)
+			(uuid 0a966c57-43d5-4f06-bb50-6616292ad10a)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 262.89 180.34) (xy 262.89 251.46) (xy 342.9 251.46) (xy 342.9 180.34)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 3fb5cfa5-35c8-4d5d-9c83-08e6cb3c34aa)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 262.89 62.23) (xy 405.13 62.23) (xy 405.13 106.68) (xy 262.89 106.68)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 4eeaaa6c-c563-49d1-abfe-aaa18f5ad4a7)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 262.89 107.95) (xy 405.13 107.95) (xy 405.13 179.07) (xy 262.89 179.07)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 8fcfa938-96ea-4632-8ef5-3d4e0bc01c8d)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 262.89 15.24) (xy 262.89 60.96) (xy 264.16 60.96) (xy 405.13 60.96) (xy 405.13 15.24)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid d40dd874-9563-4c0e-8ab3-7a24e46c2eeb)
 		)
 	)
 	(rule_area
@@ -12415,13 +12410,13 @@
 			(fill
 				(type none)
 			)
-			(uuid 5c44f44a-d189-408a-9642-19c9441b206b)
+			(uuid d6725376-30b5-49a6-a295-21ca4a3a4e95)
 		)
 	)
 	(rule_area
 		(polyline
 			(pts
-				(xy 127 15.24) (xy 261.62 15.24) (xy 261.62 251.46) (xy 127 251.46)
+				(xy 344.17 180.34) (xy 344.17 251.46) (xy 405.13 251.46) (xy 405.13 180.34)
 			)
 			(stroke
 				(width 0)
@@ -12430,7 +12425,22 @@
 			(fill
 				(type none)
 			)
-			(uuid 773d94dc-af33-4767-9415-6bf9ce69e5aa)
+			(uuid f7b1656e-e689-4e64-bacb-061c7535e42c)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 15.24 251.46) (xy 125.73 251.46) (xy 125.73 193.04) (xy 15.24 193.04) (xy 15.24 196.85) (xy 15.24 198.755)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid fda0985e-0141-4219-b84b-dd56c3f8d2e4)
 		)
 	)
 	(symbol
@@ -12637,7 +12647,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 99.06 220.98 270)
+		(at 99.06 223.52 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12645,7 +12655,7 @@
 		(dnp no)
 		(uuid "082c5782-9584-447b-bd63-2098e8355487")
 		(property "Reference" "#PWR062"
-			(at 92.71 220.98 0)
+			(at 92.71 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12654,7 +12664,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 95.504 222.25 0)
+			(at 95.504 224.79 0)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -12663,7 +12673,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 99.06 220.98 0)
+			(at 99.06 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12672,7 +12682,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 220.98 0)
+			(at 99.06 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12681,7 +12691,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 99.06 220.98 0)
+			(at 99.06 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14461,7 +14471,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 106.68 220.98 270)
+		(at 106.68 223.52 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14469,14 +14479,6 @@
 		(dnp no)
 		(uuid "2a29af32-2a93-4550-80b5-e1a22a9c2e4d")
 		(property "Reference" "U1"
-			(at 105.41 209.296 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USBLC6-2SC6"
 			(at 105.41 211.836 90)
 			(effects
 				(font
@@ -14484,8 +14486,16 @@
 				)
 			)
 		)
+		(property "Value" "USBLC6-2SC6"
+			(at 105.41 214.376 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 100.33 222.25 0)
+			(at 100.33 224.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14496,7 +14506,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
-			(at 98.425 222.25 0)
+			(at 98.425 224.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14506,7 +14516,7 @@
 			)
 		)
 		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
-			(at 106.68 220.98 0)
+			(at 106.68 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15023,7 +15033,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 232.41 146.05 90)
+		(at 233.68 146.05 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15031,7 +15041,7 @@
 		(dnp no)
 		(uuid "34b94154-f671-4c25-ab3b-e41f4493b965")
 		(property "Reference" "#PWR063"
-			(at 238.76 146.05 0)
+			(at 240.03 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15040,7 +15050,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 232.664 144.272 90)
+			(at 233.934 144.272 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15049,7 +15059,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 232.41 146.05 0)
+			(at 233.68 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15058,7 +15068,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 146.05 0)
+			(at 233.68 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15067,7 +15077,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 232.41 146.05 0)
+			(at 233.68 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)

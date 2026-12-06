@@ -1,1 +1,6 @@
-colibri-h743-fc-v1-backups/
+*-backups/
+*.log
+*.kicad_prl
+fp-info-cache
+*.lck
+\#auto_saved_files\#

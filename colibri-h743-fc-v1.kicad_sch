@@ -7552,7 +7552,7 @@
 	)
 	(text "Pads de solda referentes ao \npolo positivo (+) e negativo (-) do VIN"
 		(exclude_from_sim no)
-		(at 346.202 246.634 0)
+		(at 346.202 247.396 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -7614,9 +7614,9 @@
 		)
 		(uuid "82c994f1-b0d3-4517-8e8d-a249a29833d4")
 	)
-	(text "Microcontroller"
+	(text "STM32H743"
 		(exclude_from_sim no)
-		(at 242.824 20.828 0)
+		(at 246.634 20.828 0)
 		(effects
 			(font
 				(size 3 3)
@@ -7627,15 +7627,15 @@
 		)
 		(uuid "97756ef3-83f9-4951-a887-a3441279f7e2")
 	)
-	(text "A placa conta com um conector de cartão SD\npara salvar logs de vôos"
+	(text "A placa conta com um conector de cartão SD\npara salvar logs de voos"
 		(exclude_from_sim no)
-		(at 321.818 57.404 0)
+		(at 404.114 57.658 0)
 		(effects
 			(font
 				(size 1.5 1.5)
 				(color 255 7 27 1)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "a22b64bb-2fe1-4b6d-8b65-45ecc022a8ea")
 	)
@@ -7691,7 +7691,7 @@
 		(uuid "f5a9b45b-3e1f-4a43-8643-673ffd06317a")
 	)
 	(junction
-		(at 368.3 92.71)
+		(at 361.95 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "00fbac15-25ba-4fd9-bff4-1e3a25a2a2ea")
@@ -7731,6 +7731,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2e7c3f14-809f-488a-b46c-a7ed06a0d667")
+	)
+	(junction
+		(at 359.41 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "329b5243-fbd0-4e84-9d25-8150477c55ae")
 	)
 	(junction
 		(at 36.83 209.55)
@@ -7775,7 +7781,7 @@
 		(uuid "4f50679c-60d6-4100-837d-e51d85128b0c")
 	)
 	(junction
-		(at 358.14 31.75)
+		(at 358.14 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "53967ad3-9f0e-436c-a911-34e91aefeebb")
@@ -7827,12 +7833,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7dd02507-fe95-4878-b0e4-372025f8cda4")
-	)
-	(junction
-		(at 365.76 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "839838d1-89d7-4a25-bc81-8c02c9996d0f")
 	)
 	(junction
 		(at 224.79 158.75)
@@ -7931,7 +7931,7 @@
 		(uuid "b159ede0-ffbb-40af-923d-7672c0d0cafd")
 	)
 	(junction
-		(at 388.62 96.52)
+		(at 383.54 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b7a0ebb4-40c9-4cd7-8941-7054a191d2b0")
@@ -7955,7 +7955,7 @@
 		(uuid "d11a7db6-005d-4103-81d4-4c28847ab0fe")
 	)
 	(junction
-		(at 391.16 91.44)
+		(at 386.08 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d5dd6d2d-b61d-4fba-8047-38bb0823680e")
@@ -8009,7 +8009,7 @@
 		(uuid "f6dde75c-6beb-42db-bbf1-e1358320aa62")
 	)
 	(junction
-		(at 384.81 43.18)
+		(at 384.81 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f9edfa95-6441-4669-b61b-67ceac9253ad")
@@ -8164,7 +8164,7 @@
 	)
 	(wire
 		(pts
-			(xy 320.04 92.71) (xy 320.04 95.25)
+			(xy 320.04 90.17) (xy 320.04 95.25)
 		)
 		(stroke
 			(width 0)
@@ -8214,7 +8214,7 @@
 	)
 	(wire
 		(pts
-			(xy 311.15 74.93) (xy 311.15 77.47)
+			(xy 311.15 72.39) (xy 311.15 77.47)
 		)
 		(stroke
 			(width 0)
@@ -8244,16 +8244,6 @@
 	)
 	(wire
 		(pts
-			(xy 367.03 91.44) (xy 365.76 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c0360bf-fa1d-4571-9b3e-302b3b61dafd")
-	)
-	(wire
-		(pts
 			(xy 293.37 93.98) (xy 293.37 95.25)
 		)
 		(stroke
@@ -8264,7 +8254,7 @@
 	)
 	(wire
 		(pts
-			(xy 298.45 90.17) (xy 298.45 95.25)
+			(xy 298.45 88.9) (xy 298.45 95.25)
 		)
 		(stroke
 			(width 0)
@@ -8324,7 +8314,7 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 91.44) (xy 360.68 96.52)
+			(xy 354.33 92.71) (xy 354.33 97.79)
 		)
 		(stroke
 			(width 0)
@@ -8334,7 +8324,7 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 91.44) (xy 317.5 95.25)
+			(xy 317.5 88.9) (xy 317.5 95.25)
 		)
 		(stroke
 			(width 0)
@@ -8384,7 +8374,7 @@
 	)
 	(wire
 		(pts
-			(xy 384.81 43.18) (xy 384.81 45.72)
+			(xy 384.81 41.91) (xy 384.81 44.45)
 		)
 		(stroke
 			(width 0)
@@ -8394,7 +8384,7 @@
 	)
 	(wire
 		(pts
-			(xy 388.62 91.44) (xy 388.62 96.52)
+			(xy 383.54 92.71) (xy 383.54 97.79)
 		)
 		(stroke
 			(width 0)
@@ -8494,7 +8484,7 @@
 	)
 	(wire
 		(pts
-			(xy 392.43 77.47) (xy 392.43 80.01)
+			(xy 354.33 71.12) (xy 354.33 74.93)
 		)
 		(stroke
 			(width 0)
@@ -8504,7 +8494,7 @@
 	)
 	(wire
 		(pts
-			(xy 382.27 74.93) (xy 382.27 81.28)
+			(xy 381 73.66) (xy 381 80.01)
 		)
 		(stroke
 			(width 0)
@@ -8524,7 +8514,7 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 91.44) (xy 391.16 97.79)
+			(xy 386.08 92.71) (xy 386.08 99.06)
 		)
 		(stroke
 			(width 0)
@@ -8544,7 +8534,7 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 76.2) (xy 353.06 77.47)
+			(xy 335.28 76.2) (xy 335.28 77.47)
 		)
 		(stroke
 			(width 0)
@@ -8574,7 +8564,7 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 88.9) (xy 391.16 91.44)
+			(xy 386.08 90.17) (xy 386.08 92.71)
 		)
 		(stroke
 			(width 0)
@@ -8634,7 +8624,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.48 76.2) (xy 284.48 80.01)
+			(xy 284.48 68.58) (xy 284.48 74.93)
 		)
 		(stroke
 			(width 0)
@@ -8644,7 +8634,7 @@
 	)
 	(wire
 		(pts
-			(xy 377.19 76.2) (xy 377.19 81.28)
+			(xy 375.92 71.12) (xy 375.92 80.01)
 		)
 		(stroke
 			(width 0)
@@ -8754,7 +8744,7 @@
 	)
 	(wire
 		(pts
-			(xy 347.98 91.44) (xy 347.98 95.25)
+			(xy 339.09 91.44) (xy 339.09 96.52)
 		)
 		(stroke
 			(width 0)
@@ -8824,7 +8814,7 @@
 	)
 	(wire
 		(pts
-			(xy 388.62 96.52) (xy 388.62 97.79)
+			(xy 383.54 97.79) (xy 383.54 99.06)
 		)
 		(stroke
 			(width 0)
@@ -8894,7 +8884,7 @@
 	)
 	(wire
 		(pts
-			(xy 358.14 31.75) (xy 365.76 31.75)
+			(xy 358.14 33.02) (xy 365.76 33.02)
 		)
 		(stroke
 			(width 0)
@@ -8911,16 +8901,6 @@
 			(type default)
 		)
 		(uuid "5a285f9e-32bc-4941-9d49-3d86cf201ab1")
-	)
-	(wire
-		(pts
-			(xy 365.76 86.36) (xy 367.03 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a3ac9d3-0e54-4699-a65c-8e8df7c4ec06")
 	)
 	(wire
 		(pts
@@ -8984,7 +8964,7 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 93.98) (xy 342.9 95.25)
+			(xy 334.01 95.25) (xy 334.01 96.52)
 		)
 		(stroke
 			(width 0)
@@ -9074,7 +9054,7 @@
 	)
 	(wire
 		(pts
-			(xy 314.96 92.71) (xy 314.96 95.25)
+			(xy 314.96 91.44) (xy 314.96 95.25)
 		)
 		(stroke
 			(width 0)
@@ -9084,7 +9064,7 @@
 	)
 	(wire
 		(pts
-			(xy 379.73 74.93) (xy 379.73 81.28)
+			(xy 378.46 68.58) (xy 378.46 80.01)
 		)
 		(stroke
 			(width 0)
@@ -9154,7 +9134,7 @@
 	)
 	(wire
 		(pts
-			(xy 285.75 77.47) (xy 281.94 77.47)
+			(xy 281.94 69.85) (xy 285.75 69.85)
 		)
 		(stroke
 			(width 0)
@@ -9174,7 +9154,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 93.98) (xy 278.13 95.25)
+			(xy 278.13 92.71) (xy 278.13 95.25)
 		)
 		(stroke
 			(width 0)
@@ -9194,7 +9174,7 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 91.44) (xy 393.7 91.44)
+			(xy 386.08 92.71) (xy 388.62 92.71)
 		)
 		(stroke
 			(width 0)
@@ -9224,7 +9204,7 @@
 	)
 	(wire
 		(pts
-			(xy 386.08 93.98) (xy 386.08 97.79)
+			(xy 381 95.25) (xy 381 99.06)
 		)
 		(stroke
 			(width 0)
@@ -9384,7 +9364,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 74.93) (xy 355.6 77.47)
+			(xy 337.82 73.66) (xy 337.82 77.47)
 		)
 		(stroke
 			(width 0)
@@ -9464,7 +9444,7 @@
 	)
 	(wire
 		(pts
-			(xy 358.14 31.75) (xy 358.14 34.29)
+			(xy 358.14 33.02) (xy 358.14 29.21)
 		)
 		(stroke
 			(width 0)
@@ -9484,16 +9464,6 @@
 	)
 	(wire
 		(pts
-			(xy 367.03 86.36) (xy 367.03 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98f56cb3-f6fe-4330-b2c4-44fa69381525")
-	)
-	(wire
-		(pts
 			(xy 326.39 39.37) (xy 331.47 39.37)
 		)
 		(stroke
@@ -9504,7 +9474,7 @@
 	)
 	(wire
 		(pts
-			(xy 281.94 77.47) (xy 281.94 80.01)
+			(xy 281.94 69.85) (xy 281.94 74.93)
 		)
 		(stroke
 			(width 0)
@@ -9534,7 +9504,7 @@
 	)
 	(wire
 		(pts
-			(xy 358.14 73.66) (xy 358.14 77.47)
+			(xy 340.36 71.12) (xy 340.36 77.47)
 		)
 		(stroke
 			(width 0)
@@ -9624,6 +9594,16 @@
 	)
 	(wire
 		(pts
+			(xy 361.95 85.09) (xy 361.95 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a73f1b2c-45df-4485-ad5f-ea0d529bf338")
+	)
+	(wire
+		(pts
 			(xy 236.22 161.29) (xy 224.79 161.29)
 		)
 		(stroke
@@ -9684,7 +9664,7 @@
 	)
 	(wire
 		(pts
-			(xy 308.61 76.2) (xy 308.61 77.47)
+			(xy 308.61 74.93) (xy 308.61 77.47)
 		)
 		(stroke
 			(width 0)
@@ -9734,7 +9714,7 @@
 	)
 	(wire
 		(pts
-			(xy 354.33 31.75) (xy 358.14 31.75)
+			(xy 354.33 33.02) (xy 358.14 33.02)
 		)
 		(stroke
 			(width 0)
@@ -9774,7 +9754,17 @@
 	)
 	(wire
 		(pts
-			(xy 374.65 77.47) (xy 374.65 81.28)
+			(xy 359.41 91.44) (xy 363.22 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4392659-a890-459a-b0fe-aa80ce45f4f1")
+	)
+	(wire
+		(pts
+			(xy 373.38 73.66) (xy 373.38 80.01)
 		)
 		(stroke
 			(width 0)
@@ -9804,26 +9794,6 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 88.9) (xy 368.3 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b81efd36-b889-42ec-b9bb-642e43abe9d4")
-	)
-	(wire
-		(pts
-			(xy 365.76 91.44) (xy 365.76 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8274760-feeb-4411-a3bf-a4ee239e041c")
-	)
-	(wire
-		(pts
 			(xy 86.36 31.75) (xy 86.36 33.02)
 		)
 		(stroke
@@ -9834,7 +9804,7 @@
 	)
 	(wire
 		(pts
-			(xy 280.67 92.71) (xy 280.67 95.25)
+			(xy 280.67 90.17) (xy 280.67 95.25)
 		)
 		(stroke
 			(width 0)
@@ -9874,7 +9844,7 @@
 	)
 	(wire
 		(pts
-			(xy 381 43.18) (xy 384.81 43.18)
+			(xy 381 41.91) (xy 384.81 41.91)
 		)
 		(stroke
 			(width 0)
@@ -9894,7 +9864,7 @@
 	)
 	(wire
 		(pts
-			(xy 384.81 43.18) (xy 392.43 43.18)
+			(xy 384.81 41.91) (xy 392.43 41.91)
 		)
 		(stroke
 			(width 0)
@@ -9924,7 +9894,7 @@
 	)
 	(wire
 		(pts
-			(xy 388.62 96.52) (xy 392.43 96.52)
+			(xy 383.54 97.79) (xy 387.35 97.79)
 		)
 		(stroke
 			(width 0)
@@ -9954,7 +9924,7 @@
 	)
 	(wire
 		(pts
-			(xy 394.97 76.2) (xy 394.97 80.01)
+			(xy 356.87 68.58) (xy 356.87 74.93)
 		)
 		(stroke
 			(width 0)
@@ -10054,7 +10024,7 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 90.17) (xy 363.22 96.52)
+			(xy 356.87 90.17) (xy 356.87 97.79)
 		)
 		(stroke
 			(width 0)
@@ -10064,7 +10034,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 88.9) (xy 365.76 91.44)
+			(xy 359.41 87.63) (xy 359.41 91.44)
 		)
 		(stroke
 			(width 0)
@@ -10074,7 +10044,7 @@
 	)
 	(wire
 		(pts
-			(xy 372.11 78.74) (xy 372.11 81.28)
+			(xy 370.84 76.2) (xy 370.84 80.01)
 		)
 		(stroke
 			(width 0)
@@ -10134,7 +10104,7 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 92.71) (xy 283.21 95.25)
+			(xy 283.21 91.44) (xy 283.21 95.25)
 		)
 		(stroke
 			(width 0)
@@ -10144,7 +10114,7 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 72.39) (xy 360.68 77.47)
+			(xy 342.9 68.58) (xy 342.9 77.47)
 		)
 		(stroke
 			(width 0)
@@ -10154,7 +10124,7 @@
 	)
 	(wire
 		(pts
-			(xy 369.57 80.01) (xy 369.57 81.28)
+			(xy 368.3 78.74) (xy 368.3 80.01)
 		)
 		(stroke
 			(width 0)
@@ -10284,7 +10254,7 @@
 	)
 	(wire
 		(pts
-			(xy 389.89 78.74) (xy 389.89 80.01)
+			(xy 351.79 73.66) (xy 351.79 74.93)
 		)
 		(stroke
 			(width 0)
@@ -10324,7 +10294,7 @@
 	)
 	(wire
 		(pts
-			(xy 345.44 92.71) (xy 345.44 95.25)
+			(xy 336.55 93.98) (xy 336.55 96.52)
 		)
 		(stroke
 			(width 0)
@@ -10351,6 +10321,16 @@
 			(type default)
 		)
 		(uuid "e65a7725-23e7-498a-a7e3-456614432bfb")
+	)
+	(wire
+		(pts
+			(xy 359.41 91.44) (xy 359.41 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e68e47a6-ff11-451d-9d76-7c88270b7d26")
 	)
 	(wire
 		(pts
@@ -10404,7 +10384,7 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 92.71) (xy 368.3 96.52)
+			(xy 361.95 93.98) (xy 361.95 97.79)
 		)
 		(stroke
 			(width 0)
@@ -10424,6 +10404,16 @@
 	)
 	(wire
 		(pts
+			(xy 363.22 93.98) (xy 361.95 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0b296c2-1850-402c-8026-9f6fa097f7ba")
+	)
+	(wire
+		(pts
 			(xy 312.42 215.9) (xy 316.23 215.9)
 		)
 		(stroke
@@ -10434,7 +10424,7 @@
 	)
 	(wire
 		(pts
-			(xy 279.4 78.74) (xy 279.4 80.01)
+			(xy 279.4 72.39) (xy 279.4 74.93)
 		)
 		(stroke
 			(width 0)
@@ -10525,7 +10515,7 @@
 		(uuid "01557b72-1aa9-490d-9f92-829a3affe994")
 	)
 	(label "USART1_TX"
-		(at 298.45 90.17 180)
+		(at 298.45 88.9 180)
 		(effects
 			(font
 				(size 1 1)
@@ -10549,7 +10539,7 @@
 		(uuid "050d6606-9201-40f9-bedd-52abfc61b6ad")
 	)
 	(label "5V"
-		(at 355.6 96.52 180)
+		(at 349.25 97.79 180)
 		(effects
 			(font
 				(size 1 1)
@@ -10621,7 +10611,7 @@
 		(uuid "1201dfbb-222f-4d3e-a266-04579f12d643")
 	)
 	(label "TIM4_CH1_PWM2"
-		(at 355.6 74.93 180)
+		(at 337.82 73.66 180)
 		(effects
 			(font
 				(size 1 1)
@@ -10633,7 +10623,7 @@
 		(uuid "1207f61f-bd82-4cd3-90ae-2742d446820a")
 	)
 	(label "UART4_TEL1_RX"
-		(at 311.15 74.93 180)
+		(at 311.15 72.39 180)
 		(effects
 			(font
 				(size 1 1)
@@ -10643,18 +10633,6 @@
 			(justify right bottom)
 		)
 		(uuid "15b3388a-18bb-4723-bfb6-947510821093")
-	)
-	(label "3v3"
-		(at 360.68 86.36 270)
-		(effects
-			(font
-				(size 1 1)
-				(italic yes)
-				(color 255 255 255 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "1613f276-5092-448f-a7b2-07d53f91c7ae")
 	)
 	(label "3v3"
 		(at 389.89 30.48 0)
@@ -10681,7 +10659,7 @@
 		(uuid "16d3f519-f9f9-4d24-a50b-a327e6cc3c17")
 	)
 	(label "SPI4_MISO"
-		(at 374.65 77.47 180)
+		(at 373.38 73.66 180)
 		(effects
 			(font
 				(size 1 1)
@@ -10705,7 +10683,7 @@
 		(uuid "1b4461de-35d8-4eed-a395-3e4291179da4")
 	)
 	(label "DAT0"
-		(at 354.33 31.75 180)
+		(at 354.33 33.02 180)
 		(effects
 			(font
 				(size 1 1)
@@ -10729,7 +10707,7 @@
 		(uuid "1ba1bf80-4270-4b2f-8fdf-80b0b7e1a2e8")
 	)
 	(label "USART6_RC_TX"
-		(at 278.13 93.98 180)
+		(at 278.13 92.71 180)
 		(effects
 			(font
 				(size 1 1)
@@ -10741,7 +10719,7 @@
 		(uuid "1cd0ac1d-d772-4873-8f71-abfde1368fa2")
 	)
 	(label "3v3"
-		(at 373.38 92.71 0)
+		(at 368.3 93.98 0)
 		(effects
 			(font
 				(size 1 1)
@@ -10777,7 +10755,7 @@
 		(uuid "22fad38a-a79f-4b6c-a685-f73ef899c11b")
 	)
 	(label "SWD"
-		(at 345.44 92.71 180)
+		(at 336.55 93.98 180)
 		(effects
 			(font
 				(size 1 1)
@@ -10789,7 +10767,7 @@
 		(uuid "23cb7131-6120-4a89-9f2c-fa1ba1b0f1b3")
 	)
 	(label "I2C1_SCL"
-		(at 368.3 88.9 270)
+		(at 361.95 85.09 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11016,7 +10994,7 @@
 		(uuid "3ee8a32a-cd4e-45a7-86e0-350d7793cdf3")
 	)
 	(label "3v3"
-		(at 386.08 93.98 180)
+		(at 381 95.25 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11052,7 +11030,7 @@
 		(uuid "423ba9ef-6668-4fd8-9b4f-9acdd657ef9b")
 	)
 	(label "UART8_GPS_RX"
-		(at 363.22 90.17 180)
+		(at 356.87 90.17 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11076,7 +11054,7 @@
 		(uuid "44f92b64-9cc9-44a4-a471-714b7e09a4ff")
 	)
 	(label "3v3"
-		(at 397.51 96.52 0)
+		(at 392.43 97.79 0)
 		(effects
 			(font
 				(size 1 1)
@@ -11172,7 +11150,7 @@
 		(uuid "519e7dca-84b3-4db3-8c4c-328bdee637fd")
 	)
 	(label "I2C1_SDA"
-		(at 365.76 88.9 270)
+		(at 359.41 87.63 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11184,7 +11162,7 @@
 		(uuid "51ba6f2a-f715-442b-ab6c-7681a34b9aca")
 	)
 	(label "TIM5_CH3_PWM4"
-		(at 360.68 72.39 180)
+		(at 342.9 68.58 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11244,7 +11222,7 @@
 		(uuid "606ea83b-50e3-4da6-a47a-39b173bdc6a8")
 	)
 	(label "USART6_RC_RX"
-		(at 280.67 92.71 180)
+		(at 280.67 90.17 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11279,6 +11257,18 @@
 		)
 		(uuid "6514641b-8202-4db5-9f16-7337a4a214e5")
 	)
+	(label "3v3"
+		(at 368.3 91.44 0)
+		(effects
+			(font
+				(size 1 1)
+				(italic yes)
+				(color 255 255 255 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "665fc525-18c9-4355-9434-f79f54e4acdf")
+	)
 	(label "USART3_TX"
 		(at 220.98 133.35 0)
 		(effects
@@ -11292,7 +11282,7 @@
 		(uuid "66a30cfe-c727-4a0f-9cdd-f79a975abe48")
 	)
 	(label "3v3"
-		(at 389.89 45.72 0)
+		(at 389.89 44.45 0)
 		(effects
 			(font
 				(size 1 1)
@@ -11339,7 +11329,7 @@
 		(uuid "6c87af7e-041a-4f84-b27a-bededb16bc9f")
 	)
 	(label "USART3_RX"
-		(at 317.5 91.44 180)
+		(at 317.5 88.9 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11351,7 +11341,7 @@
 		(uuid "6d4a1098-bc26-49ac-9b18-f9881ed23d41")
 	)
 	(label "TIM5_CH4_PWM3"
-		(at 358.14 73.66 180)
+		(at 340.36 71.12 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11447,7 +11437,7 @@
 		(uuid "7d63c8fe-0653-4aef-a4ae-79afc8b08ca7")
 	)
 	(label "TIM1_CH1_PWM1"
-		(at 353.06 76.2 180)
+		(at 335.28 76.2 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11603,7 +11593,7 @@
 		(uuid "9ea762c7-1f09-4936-b778-fb845115140a")
 	)
 	(label "SWCLK"
-		(at 347.98 91.44 180)
+		(at 339.09 91.44 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11627,7 +11617,7 @@
 		(uuid "a3cda71a-306d-4d28-b1cc-6fa0c15cf6f9")
 	)
 	(label "UART8_GPS_TX"
-		(at 360.68 91.44 180)
+		(at 354.33 92.71 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11639,7 +11629,7 @@
 		(uuid "a401b6e2-bfaf-4200-bef2-6cb9b7a877f5")
 	)
 	(label "3v3"
-		(at 392.43 77.47 180)
+		(at 354.33 71.12 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11662,7 +11652,7 @@
 		(uuid "abe2f862-489f-4761-87d0-f372ab437ced")
 	)
 	(label "ADC3_INP"
-		(at 394.97 76.2 180)
+		(at 356.87 68.58 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11686,7 +11676,7 @@
 		(uuid "ac8dfa7e-fdaa-4f1f-8579-4ec7ceed634d")
 	)
 	(label "I2C4_SDA"
-		(at 388.62 91.44 180)
+		(at 383.54 92.71 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11722,7 +11712,7 @@
 		(uuid "b03569b9-72c4-42ad-899d-f8cb99041b87")
 	)
 	(label "5V"
-		(at 276.86 80.01 180)
+		(at 276.86 74.93 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11758,7 +11748,7 @@
 		(uuid "b459a63f-7a0b-4281-bb96-3cd5a5899f3c")
 	)
 	(label "USART3_TX"
-		(at 314.96 92.71 180)
+		(at 314.96 91.44 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11782,7 +11772,7 @@
 		(uuid "b793b18b-86a0-4fe4-b7e1-34da4bdfa6bd")
 	)
 	(label "DAT3"
-		(at 381 43.18 180)
+		(at 381 41.91 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11794,7 +11784,7 @@
 		(uuid "b7a909d2-d9cd-4ae7-9303-ef05e0473a89")
 	)
 	(label "UART7_TEL2_RX"
-		(at 281.94 77.47 180)
+		(at 281.94 69.85 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11854,7 +11844,7 @@
 		(uuid "c1a4c787-505c-4c40-83a7-fa6c3fc2e20f")
 	)
 	(label "SPI4_MOSI"
-		(at 377.19 76.2 180)
+		(at 375.92 71.12 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11962,7 +11952,7 @@
 		(uuid "d5159e53-b1f8-479d-9dd6-7517dbc6b578")
 	)
 	(label "SPI4_NSS"
-		(at 379.73 74.93 180)
+		(at 378.46 68.58 180)
 		(effects
 			(font
 				(size 1 1)
@@ -11986,7 +11976,7 @@
 		(uuid "d807e223-43e4-4f96-b2b0-2037033d1b34")
 	)
 	(label "I2C4_SCL"
-		(at 391.16 88.9 180)
+		(at 386.08 90.17 180)
 		(effects
 			(font
 				(size 1 1)
@@ -12070,7 +12060,7 @@
 		(uuid "e4d6c9d2-f59b-44b4-84a1-77f083f12651")
 	)
 	(label "DAT0"
-		(at 365.76 31.75 0)
+		(at 365.76 33.02 0)
 		(effects
 			(font
 				(size 1 1)
@@ -12082,7 +12072,7 @@
 		(uuid "e5913320-a9b0-4586-9bd6-fb198b37087f")
 	)
 	(label "DAT3"
-		(at 392.43 43.18 0)
+		(at 392.43 41.91 0)
 		(effects
 			(font
 				(size 1 1)
@@ -12094,7 +12084,7 @@
 		(uuid "e62ff36d-8569-49ea-8850-4c3d0f10567a")
 	)
 	(label "UART4_TEL1_TX"
-		(at 308.61 76.2 180)
+		(at 308.61 74.93 180)
 		(effects
 			(font
 				(size 1 1)
@@ -12153,7 +12143,7 @@
 		(uuid "eecdf9fa-388a-4627-9e5a-13eaf7546a9a")
 	)
 	(label "5V"
-		(at 369.57 80.01 180)
+		(at 368.3 78.74 180)
 		(effects
 			(font
 				(size 1 1)
@@ -12165,7 +12155,7 @@
 		(uuid "f0471fa9-c3b3-43b8-910b-b512ae271a02")
 	)
 	(label "UART7_TEL2_TX"
-		(at 279.4 78.74 180)
+		(at 279.4 72.39 180)
 		(effects
 			(font
 				(size 1 1)
@@ -12189,7 +12179,7 @@
 		(uuid "f5cac2e0-c661-44d2-a16b-4cee20eaf771")
 	)
 	(label "SPI4_SCK"
-		(at 372.11 78.74 180)
+		(at 370.84 76.2 180)
 		(effects
 			(font
 				(size 1 1)
@@ -12237,7 +12227,7 @@
 		(uuid "f8bc9b34-31d6-403e-b8c7-ad657b1ec944")
 	)
 	(label "3v3"
-		(at 398.78 91.44 0)
+		(at 393.7 92.71 0)
 		(effects
 			(font
 				(size 1 1)
@@ -12261,7 +12251,7 @@
 		(uuid "f94bf366-bdf9-4cba-a501-8c27d01d00ba")
 	)
 	(label "3v3"
-		(at 363.22 34.29 0)
+		(at 363.22 29.21 0)
 		(effects
 			(font
 				(size 1 1)
@@ -12311,7 +12301,7 @@
 	(rule_area
 		(polyline
 			(pts
-				(xy 15.24 132.08) (xy 15.24 190.5) (xy 125.73 190.5) (xy 125.73 132.08)
+				(xy 262.89 62.23) (xy 405.13 62.23) (xy 405.13 106.68) (xy 262.89 106.68)
 			)
 			(stroke
 				(width 0)
@@ -12320,52 +12310,7 @@
 			(fill
 				(type none)
 			)
-			(uuid 08094178-3253-4351-89b3-1ec52e025995)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 262.89 107.95) (xy 405.13 107.95) (xy 405.13 179.07) (xy 262.89 179.07)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 14bf3e49-a960-478a-9bf8-168096e50eb0)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 262.89 15.24) (xy 262.89 60.96) (xy 264.16 60.96) (xy 405.13 60.96) (xy 405.13 15.24)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 4171edeb-b52e-43b9-ac6b-cbecc4f3dd7d)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 262.89 180.34) (xy 262.89 251.46) (xy 342.9 251.46) (xy 342.9 180.34)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 786841bc-de78-4831-a8c7-19a0438c0d13)
+			(uuid 038863e5-41b7-4174-8d9f-c4b87c534185)
 		)
 	)
 	(rule_area
@@ -12380,37 +12325,7 @@
 			(fill
 				(type none)
 			)
-			(uuid 791b75da-00bc-4290-b13e-95c4d9ff9791)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 125.73 15.24) (xy 15.24 15.24) (xy 15.24 130.81) (xy 125.73 130.81)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid b2a04bdb-fcaa-4689-a949-fd0024db394b)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 127 15.24) (xy 261.62 15.24) (xy 261.62 251.46) (xy 127 251.46)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid bfd8be5b-4704-41f0-81f0-39320665b931)
+			(uuid 03e3cf04-c10b-4c8b-8071-1022d7f6f8b5)
 		)
 	)
 	(rule_area
@@ -12425,13 +12340,13 @@
 			(fill
 				(type none)
 			)
-			(uuid e7fbd678-e7aa-4f30-94b3-7a8ba76962d9)
+			(uuid 0659ce2a-45ea-4ef3-852f-5b42b9228e54)
 		)
 	)
 	(rule_area
 		(polyline
 			(pts
-				(xy 262.89 62.23) (xy 405.13 62.23) (xy 405.13 106.68) (xy 262.89 106.68)
+				(xy 262.89 180.34) (xy 262.89 251.46) (xy 342.9 251.46) (xy 342.9 180.34)
 			)
 			(stroke
 				(width 0)
@@ -12440,7 +12355,82 @@
 			(fill
 				(type none)
 			)
-			(uuid fc104a8f-081e-46f8-9a69-132ed4f60d9d)
+			(uuid 0b0f4f7d-84e3-4a7d-86b1-c9b06a6c6180)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 262.89 15.24) (xy 262.89 60.96) (xy 264.16 60.96) (xy 405.13 60.96) (xy 405.13 15.24)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 15668733-16cd-4f94-acef-4072c300f048)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 262.89 107.95) (xy 405.13 107.95) (xy 405.13 179.07) (xy 262.89 179.07)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 15ba709e-c8a7-4412-8b86-d7f4e84e04b6)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 125.73 15.24) (xy 15.24 15.24) (xy 15.24 130.81) (xy 125.73 130.81)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 51668a96-f35b-4c7b-b0d6-329776564343)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 15.24 132.08) (xy 15.24 190.5) (xy 125.73 190.5) (xy 125.73 132.08)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 5c44f44a-d189-408a-9642-19c9441b206b)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 127 15.24) (xy 261.62 15.24) (xy 261.62 251.46) (xy 127 251.46)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 773d94dc-af33-4767-9415-6bf9ce69e5aa)
 		)
 	)
 	(symbol
@@ -13189,7 +13179,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 279.4 85.09 90)
+		(at 279.4 80.01 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13197,7 +13187,7 @@
 		(dnp no)
 		(uuid "13a7e741-e9dd-4ee4-8cd3-8359b4dfbb82")
 		(property "Reference" "TEL2_CONN_UART7"
-			(at 280.416 87.122 90)
+			(at 280.416 82.042 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -13205,7 +13195,7 @@
 			)
 		)
 		(property "Value" "TEL2_conn"
-			(at 280.67 88.138 90)
+			(at 280.67 83.058 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -13214,7 +13204,7 @@
 			)
 		)
 		(property "Footprint" "JST Connector:JST_GH_BM04B-GHS-TBT_04x1.25mm_Straight"
-			(at 279.4 85.09 0)
+			(at 279.4 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13223,7 +13213,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 279.4 85.09 0)
+			(at 279.4 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13232,7 +13222,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 279.4 85.09 0)
+			(at 279.4 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13263,7 +13253,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 382.27 74.93 180)
+		(at 381 73.66 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13271,7 +13261,7 @@
 		(dnp no)
 		(uuid "146eb3d0-ab88-4f74-bde8-c8afaea552bd")
 		(property "Reference" "#PWR047"
-			(at 382.27 68.58 0)
+			(at 381 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13280,7 +13270,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 382.27 71.628 0)
+			(at 381 70.358 0)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -13288,7 +13278,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 382.27 74.93 0)
+			(at 381 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13297,7 +13287,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 382.27 74.93 0)
+			(at 381 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13306,7 +13296,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 382.27 74.93 0)
+			(at 381 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14263,7 +14253,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 394.97 96.52 90)
+		(at 389.89 97.79 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14271,7 +14261,7 @@
 		(dnp no)
 		(uuid "2541e325-4d72-4378-9855-5dc5b99db5d3")
 		(property "Reference" "R22"
-			(at 394.716 93.218 90)
+			(at 389.636 94.488 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -14279,7 +14269,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 394.97 94.996 90)
+			(at 389.89 96.266 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -14287,7 +14277,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 394.97 96.52 0)
+			(at 389.89 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14296,7 +14286,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 394.97 96.52 0)
+			(at 389.89 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14305,7 +14295,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 394.97 96.52 0)
+			(at 389.89 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14330,7 +14320,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 370.84 92.71 270)
+		(at 365.76 93.98 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14338,7 +14328,7 @@
 		(dnp no)
 		(uuid "26e57a1b-e501-40d3-923b-12d36940a798")
 		(property "Reference" "R21"
-			(at 371.094 97.028 90)
+			(at 366.014 98.298 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -14346,7 +14336,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 370.84 95.25 90)
+			(at 365.76 96.52 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -14354,7 +14344,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 370.84 92.71 0)
+			(at 365.76 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14363,7 +14353,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 370.84 92.71 0)
+			(at 365.76 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14372,7 +14362,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 370.84 92.71 0)
+			(at 365.76 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14397,7 +14387,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 386.08 102.87 90)
+		(at 381 104.14 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14405,7 +14395,7 @@
 		(dnp no)
 		(uuid "280ae53e-11f9-4902-85f2-98d26e3ff889")
 		(property "Reference" "I2C4_CONN1"
-			(at 387.096 103.632 90)
+			(at 382.016 104.902 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -14413,7 +14403,7 @@
 			)
 		)
 		(property "Value" "I2C4_conn"
-			(at 387.35 105.918 90)
+			(at 382.27 107.188 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -14422,7 +14412,7 @@
 			)
 		)
 		(property "Footprint" "JST Connector:JST_GH_BM04B-GHS-TBT_04x1.25mm_Straight"
-			(at 386.08 102.87 0)
+			(at 381 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14431,7 +14421,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 386.08 102.87 0)
+			(at 381 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14440,7 +14430,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 386.08 102.87 0)
+			(at 381 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14885,7 +14875,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 355.6 82.55 90)
+		(at 337.82 82.55 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14893,7 +14883,7 @@
 		(dnp no)
 		(uuid "3106ffc8-c5ed-4a99-9fc9-cef404aaf3f7")
 		(property "Reference" "PWM_CONN1"
-			(at 356.87 83.566 90)
+			(at 339.09 83.566 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -14901,7 +14891,7 @@
 			)
 		)
 		(property "Value" "RC_conn"
-			(at 356.87 84.836 90)
+			(at 339.09 84.836 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -14910,7 +14900,7 @@
 			)
 		)
 		(property "Footprint" "JST Connector:JST_GH_BM04B-GHS-TBT_04x1.25mm_Straight"
-			(at 355.6 82.55 0)
+			(at 337.82 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14919,7 +14909,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 355.6 82.55 0)
+			(at 337.82 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14928,7 +14918,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 355.6 82.55 0)
+			(at 337.82 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15893,7 +15883,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://static.chipdip.ru/lib/987/DOC041987259.pdf"
 			(at 31.75 215.9 0)
 			(effects
 				(font
@@ -16466,7 +16456,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 284.48 76.2 180)
+		(at 284.48 68.58 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16474,7 +16464,7 @@
 		(dnp no)
 		(uuid "4d17f90e-9b10-4997-aafb-e9540713013d")
 		(property "Reference" "#PWR049"
-			(at 284.48 69.85 0)
+			(at 284.48 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16483,7 +16473,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 284.48 72.644 0)
+			(at 284.48 65.024 0)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -16491,7 +16481,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 284.48 76.2 0)
+			(at 284.48 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16500,7 +16490,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 284.48 76.2 0)
+			(at 284.48 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16509,7 +16499,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 284.48 76.2 0)
+			(at 284.48 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16600,7 +16590,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 290.83 77.47 90)
+		(at 290.83 69.85 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16608,7 +16598,7 @@
 		(dnp no)
 		(uuid "5047ca38-cc3b-4dd9-99b3-020bae58f9c3")
 		(property "Reference" "#PWR048"
-			(at 297.18 77.47 0)
+			(at 297.18 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16617,7 +16607,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 294.64 75.946 0)
+			(at 294.64 68.326 0)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -16626,7 +16616,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 290.83 77.47 0)
+			(at 290.83 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16635,7 +16625,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 290.83 77.47 0)
+			(at 290.83 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16644,7 +16634,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 290.83 77.47 0)
+			(at 290.83 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16771,7 +16761,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 342.9 93.98 270)
+		(at 334.01 95.25 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16779,7 +16769,7 @@
 		(dnp no)
 		(uuid "51fc8955-e810-443d-9eb2-07d475738f13")
 		(property "Reference" "#PWR052"
-			(at 336.55 93.98 0)
+			(at 327.66 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16788,7 +16778,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 341.884 91.44 90)
+			(at 330.454 96.52 0)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -16797,7 +16787,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 342.9 93.98 0)
+			(at 334.01 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16806,7 +16796,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 342.9 93.98 0)
+			(at 334.01 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16815,7 +16805,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 342.9 93.98 0)
+			(at 334.01 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17337,7 +17327,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 389.89 78.74 270)
+		(at 351.79 73.66 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17345,7 +17335,7 @@
 		(dnp no)
 		(uuid "5de4150b-bd20-458e-a179-bd59cc7d49a0")
 		(property "Reference" "#PWR053"
-			(at 383.54 78.74 0)
+			(at 345.44 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17354,7 +17344,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 389.382 76.708 90)
+			(at 351.282 71.628 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -17363,7 +17353,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 389.89 78.74 0)
+			(at 351.79 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17372,7 +17362,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 389.89 78.74 0)
+			(at 351.79 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17381,7 +17371,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 389.89 78.74 0)
+			(at 351.79 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17435,7 +17425,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
 			(at 379.73 144.78 0)
 			(effects
 				(font
@@ -17809,7 +17799,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x06_Pin")
-		(at 374.65 86.36 90)
+		(at 373.38 85.09 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17817,7 +17807,7 @@
 		(dnp no)
 		(uuid "69a02e80-a500-4941-ae15-eb803c485069")
 		(property "Reference" "SPI4_CONN1"
-			(at 375.92 88.138 90)
+			(at 374.65 86.868 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -17825,7 +17815,7 @@
 			)
 		)
 		(property "Value" "Conn_01x06_Pin"
-			(at 375.92 91.44 90)
+			(at 374.65 90.17 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -17834,7 +17824,7 @@
 			)
 		)
 		(property "Footprint" "JST Connector:JST_GH_BM06B-GHS-TBT_06x1.25mm_Straight"
-			(at 374.65 86.36 0)
+			(at 373.38 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17843,7 +17833,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 374.65 86.36 0)
+			(at 373.38 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17852,7 +17842,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x06, script generated"
-			(at 374.65 86.36 0)
+			(at 373.38 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18025,7 +18015,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 387.35 45.72 270)
+		(at 387.35 44.45 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18033,7 +18023,7 @@
 		(dnp no)
 		(uuid "6e294200-dd39-4c1e-a4c6-fcc4cbea4e19")
 		(property "Reference" "R9"
-			(at 388.366 48.006 90)
+			(at 388.366 46.736 90)
 			(effects
 				(font
 					(size 0.635 0.635)
@@ -18042,7 +18032,7 @@
 			)
 		)
 		(property "Value" "47K"
-			(at 388.62 49.53 90)
+			(at 388.62 48.26 90)
 			(effects
 				(font
 					(size 0.635 0.635)
@@ -18051,7 +18041,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 387.35 45.72 0)
+			(at 387.35 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18060,7 +18050,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 387.35 45.72 0)
+			(at 387.35 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18069,7 +18059,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 387.35 45.72 0)
+			(at 387.35 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18401,7 +18391,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 396.24 91.44 90)
+		(at 391.16 92.71 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18409,7 +18399,7 @@
 		(dnp no)
 		(uuid "81ec3075-f95d-408c-a9d4-581099736126")
 		(property "Reference" "R23"
-			(at 395.986 88.138 90)
+			(at 390.906 89.408 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -18417,7 +18407,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 396.24 89.916 90)
+			(at 391.16 91.186 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -18425,7 +18415,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 396.24 91.44 0)
+			(at 391.16 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18434,7 +18424,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 396.24 91.44 0)
+			(at 391.16 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18443,7 +18433,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 396.24 91.44 0)
+			(at 391.16 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18567,7 +18557,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.vishay.com/docs/88751/ss32.pdf"
 			(at 374.65 128.27 0)
 			(effects
 				(font
@@ -19086,7 +19076,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 363.22 86.36 270)
+		(at 365.76 91.44 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -19094,7 +19084,7 @@
 		(dnp no)
 		(uuid "8f440048-fd8d-4628-8627-6267289bf16d")
 		(property "Reference" "R20"
-			(at 363.22 83.058 90)
+			(at 365.506 89.154 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -19102,7 +19092,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 363.22 84.328 90)
+			(at 365.506 87.884 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -19110,7 +19100,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 363.22 86.36 0)
+			(at 365.76 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19119,7 +19109,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 363.22 86.36 0)
+			(at 365.76 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19128,7 +19118,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 363.22 86.36 0)
+			(at 365.76 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19557,7 +19547,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 345.44 100.33 90)
+		(at 336.55 101.6 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -19565,7 +19555,7 @@
 		(dnp no)
 		(uuid "9ae3db26-de57-4b9a-9792-2325890d52c7")
 		(property "Reference" "SWD_CONN1"
-			(at 345.44 102.108 90)
+			(at 336.55 103.378 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -19573,7 +19563,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03_Pin"
-			(at 345.44 105.41 90)
+			(at 336.55 106.68 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19582,7 +19572,7 @@
 			)
 		)
 		(property "Footprint" "JST Connector:JST_GH_BM03B-GHS-TBT_03x1.25mm_Straight"
-			(at 345.44 100.33 0)
+			(at 336.55 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19591,7 +19581,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 345.44 100.33 0)
+			(at 336.55 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19600,7 +19590,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 345.44 100.33 0)
+			(at 336.55 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19628,7 +19618,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 283.21 92.71 180)
+		(at 283.21 91.44 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -19636,7 +19626,7 @@
 		(dnp no)
 		(uuid "9b57831c-5e67-4d56-8884-2e39ed7b91cb")
 		(property "Reference" "#PWR054"
-			(at 283.21 86.36 0)
+			(at 283.21 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19645,7 +19635,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 283.21 89.408 0)
+			(at 283.21 88.138 0)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -19653,7 +19643,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 283.21 92.71 0)
+			(at 283.21 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19662,7 +19652,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 283.21 92.71 0)
+			(at 283.21 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19671,7 +19661,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 283.21 92.71 0)
+			(at 283.21 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19895,7 +19885,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x06_Pin")
-		(at 360.68 101.6 90)
+		(at 354.33 102.87 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -19903,7 +19893,7 @@
 		(dnp no)
 		(uuid "a11d4ad9-4789-43a7-b38e-221b89f8c635")
 		(property "Reference" "GPSCOMPASS_CONN_UART8_I2C1"
-			(at 361.95 103.378 90)
+			(at 355.6 104.648 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -19911,7 +19901,7 @@
 			)
 		)
 		(property "Value" "Conn_01x06_Pin"
-			(at 361.95 106.68 90)
+			(at 355.6 107.95 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -19920,7 +19910,7 @@
 			)
 		)
 		(property "Footprint" "JST Connector:JST_GH_BM06B-GHS-TBT_06x1.25mm_Straight"
-			(at 360.68 101.6 0)
+			(at 354.33 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19929,7 +19919,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 360.68 101.6 0)
+			(at 354.33 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19938,7 +19928,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x06, script generated"
-			(at 360.68 101.6 0)
+			(at 354.33 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20194,7 +20184,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 288.29 77.47 270)
+		(at 288.29 69.85 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -20202,7 +20192,7 @@
 		(dnp no)
 		(uuid "a3d61fe2-d972-493b-81e4-b5cf03909f40")
 		(property "Reference" "R19"
-			(at 288.798 80.01 90)
+			(at 288.798 72.39 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -20210,7 +20200,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 288.544 81.534 90)
+			(at 288.544 73.914 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -20218,7 +20208,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 288.29 77.47 0)
+			(at 288.29 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20227,7 +20217,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 288.29 77.47 0)
+			(at 288.29 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20236,7 +20226,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 288.29 77.47 0)
+			(at 288.29 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20922,7 +20912,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 360.68 34.29 270)
+		(at 360.68 29.21 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -20930,7 +20920,7 @@
 		(dnp no)
 		(uuid "b637aac4-9b72-4e78-b8e4-535b5c19280a")
 		(property "Reference" "R5"
-			(at 361.696 36.322 90)
+			(at 361.442 25.146 90)
 			(effects
 				(font
 					(size 0.635 0.635)
@@ -20939,7 +20929,7 @@
 			)
 		)
 		(property "Value" "47K"
-			(at 361.95 37.846 90)
+			(at 361.696 26.67 90)
 			(effects
 				(font
 					(size 0.635 0.635)
@@ -20948,7 +20938,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 360.68 34.29 0)
+			(at 360.68 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20957,7 +20947,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 360.68 34.29 0)
+			(at 360.68 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20966,7 +20956,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 360.68 34.29 0)
+			(at 360.68 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21323,7 +21313,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 383.54 97.79 180)
+		(at 378.46 99.06 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -21331,7 +21321,7 @@
 		(dnp no)
 		(uuid "c207c291-91f9-4fab-95ff-864c58ebfe5a")
 		(property "Reference" "#PWR046"
-			(at 383.54 91.44 0)
+			(at 378.46 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21340,7 +21330,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 380.746 94.996 0)
+			(at 375.666 96.266 0)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -21349,7 +21339,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 383.54 97.79 0)
+			(at 378.46 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21358,7 +21348,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 383.54 97.79 0)
+			(at 378.46 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21367,7 +21357,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 383.54 97.79 0)
+			(at 378.46 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22282,7 +22272,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 358.14 96.52 180)
+		(at 351.79 97.79 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22290,7 +22280,7 @@
 		(dnp no)
 		(uuid "e4dc06b5-e200-424e-839e-d120922b52cc")
 		(property "Reference" "#PWR055"
-			(at 358.14 90.17 0)
+			(at 351.79 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22299,7 +22289,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 356.108 92.964 0)
+			(at 349.758 94.234 0)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -22308,7 +22298,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 358.14 96.52 0)
+			(at 351.79 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22317,7 +22307,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 358.14 96.52 0)
+			(at 351.79 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22326,7 +22316,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 358.14 96.52 0)
+			(at 351.79 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22414,7 +22404,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 392.43 85.09 90)
+		(at 354.33 80.01 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22422,7 +22412,7 @@
 		(dnp no)
 		(uuid "e5ef9a4d-cc19-4760-b908-ade738df583f")
 		(property "Reference" "ADC3_CONN1"
-			(at 392.43 86.36 90)
+			(at 354.33 81.28 90)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -22430,7 +22420,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03_Pin"
-			(at 392.43 90.17 90)
+			(at 354.33 85.09 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22439,7 +22429,7 @@
 			)
 		)
 		(property "Footprint" "JST Connector:JST_GH_BM03B-GHS-TBT_03x1.25mm_Straight"
-			(at 392.43 85.09 0)
+			(at 354.33 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22448,7 +22438,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 392.43 85.09 0)
+			(at 354.33 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22457,7 +22447,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 392.43 85.09 0)
+			(at 354.33 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23232,7 +23222,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 320.04 92.71 180)
+		(at 320.04 90.17 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -23240,7 +23230,7 @@
 		(dnp no)
 		(uuid "fb94cd65-ed2d-4d26-a7db-df76839d9ba1")
 		(property "Reference" "#PWR050"
-			(at 320.04 86.36 0)
+			(at 320.04 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23249,7 +23239,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 319.024 89.154 0)
+			(at 319.024 86.614 0)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -23258,7 +23248,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 320.04 92.71 0)
+			(at 320.04 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23267,7 +23257,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 320.04 92.71 0)
+			(at 320.04 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23276,7 +23266,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 320.04 92.71 0)
+			(at 320.04 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)

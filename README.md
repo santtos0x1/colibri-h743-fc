@@ -57,3 +57,5 @@ Hardware design for the **Colibri H743**, a custom 4-layer Unmanned Aerial Vehic
 * \[x\] Zero-error ERC/DRC sign-off and JLCPCB DFM check
 
 * \[ \] First prototype batch fabrication (`v1.0`) and hardware-in-the-loop bring-up
+
+* \[ \] Finish flight controller v1.0 'hwdef' firmware

@@ -12311,7 +12311,7 @@
 	(rule_area
 		(polyline
 			(pts
-				(xy 127 15.24) (xy 261.62 15.24) (xy 261.62 251.46) (xy 127 251.46)
+				(xy 15.24 132.08) (xy 15.24 190.5) (xy 125.73 190.5) (xy 125.73 132.08)
 			)
 			(stroke
 				(width 0)
@@ -12320,7 +12320,7 @@
 			(fill
 				(type none)
 			)
-			(uuid 0567498a-9978-4811-b3bb-1a025f9502e6)
+			(uuid 2a8b1476-34d0-4d65-84da-48a3ef579848)
 		)
 	)
 	(rule_area
@@ -12335,97 +12335,7 @@
 			(fill
 				(type none)
 			)
-			(uuid 0a966c57-43d5-4f06-bb50-6616292ad10a)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 262.89 180.34) (xy 262.89 251.46) (xy 342.9 251.46) (xy 342.9 180.34)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 3fb5cfa5-35c8-4d5d-9c83-08e6cb3c34aa)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 262.89 62.23) (xy 405.13 62.23) (xy 405.13 106.68) (xy 262.89 106.68)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 4eeaaa6c-c563-49d1-abfe-aaa18f5ad4a7)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 262.89 107.95) (xy 405.13 107.95) (xy 405.13 179.07) (xy 262.89 179.07)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 8fcfa938-96ea-4632-8ef5-3d4e0bc01c8d)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 262.89 15.24) (xy 262.89 60.96) (xy 264.16 60.96) (xy 405.13 60.96) (xy 405.13 15.24)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid d40dd874-9563-4c0e-8ab3-7a24e46c2eeb)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 15.24 132.08) (xy 15.24 190.5) (xy 125.73 190.5) (xy 125.73 132.08)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid d6725376-30b5-49a6-a295-21ca4a3a4e95)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 344.17 180.34) (xy 344.17 251.46) (xy 405.13 251.46) (xy 405.13 180.34)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid f7b1656e-e689-4e64-bacb-061c7535e42c)
+			(uuid 3b8b7430-9b38-4bf5-afae-6d55d109bce7)
 		)
 	)
 	(rule_area
@@ -12440,7 +12350,97 @@
 			(fill
 				(type none)
 			)
-			(uuid fda0985e-0141-4219-b84b-dd56c3f8d2e4)
+			(uuid 4ac2638e-e99c-40ad-8bc6-7b31dd044641)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 262.89 180.34) (xy 262.89 251.46) (xy 342.9 251.46) (xy 342.9 180.34)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 6cd318de-862a-4a8d-865b-9259a9452f54)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 344.17 180.34) (xy 344.17 251.46) (xy 405.13 251.46) (xy 405.13 180.34)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 7bfbe956-1070-4874-9212-4ac5f9dd818b)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 262.89 15.24) (xy 262.89 60.96) (xy 264.16 60.96) (xy 405.13 60.96) (xy 405.13 15.24)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 9fca8540-9dd6-490c-a475-4dcd317673ba)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 262.89 107.95) (xy 405.13 107.95) (xy 405.13 179.07) (xy 262.89 179.07)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid b87f95a4-4872-4ca2-ac74-7237887b1d8c)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 262.89 62.23) (xy 405.13 62.23) (xy 405.13 106.68) (xy 262.89 106.68)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid eecfbab5-ea4c-4c68-b666-8491ef579bc3)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 127 15.24) (xy 261.62 15.24) (xy 261.62 251.46) (xy 127 251.46)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid fa02f58d-c138-4906-8fe7-526fa815f48b)
 		)
 	)
 	(symbol
@@ -17418,7 +17418,7 @@
 				)
 			)
 		)
-		(property "Value" "SS34"
+		(property "Value" "SMA-SS34"
 			(at 377.19 144.272 0)
 			(effects
 				(font
@@ -18550,7 +18550,7 @@
 				)
 			)
 		)
-		(property "Value" "SS34"
+		(property "Value" "SMA-SS34"
 			(at 374.65 125.984 0)
 			(effects
 				(font

@@ -570,7 +570,7 @@
       "idf": "",
       "netlist": "",
       "plot": "fabrication/gerb/",
-      "pos_files": "fabrication/cpl/",
+      "pos_files": "production/",
       "specctra_dsn": "colibri-h743-fc.dsn",
       "step": "colibri-h743-fc-v2.step",
       "svg": "",

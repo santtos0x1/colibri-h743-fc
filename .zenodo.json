@@ -1,0 +1,14 @@
+{
+  "title": "Colibri H743: Open-Source Low-Cost Flight Controller based on STM32H743",
+  "description": "Open-source flight controller hardware designed in KiCad 9 around the STM32H743, developed within the Educa Drones project at the CETEIA laboratory (IF Baiano). Design complete, not yet fabricated or flight-tested.",
+  "upload_type": "other",
+  "license": "cern-ohl-s-2.0",
+  "creators": [
+    {
+      "name": "Santos, Ruan",
+      "affiliation": "Instituto Federal Baiano (IF Baiano)",
+      "orcid": "0009-0000-3646-1210"
+    }
+  ],
+  "keywords": ["flight controller", "STM32H743", "open hardware", "KiCad", "UAV", "drone", "ArduPilot", "PX4"]
+}

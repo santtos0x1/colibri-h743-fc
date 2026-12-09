@@ -126,3 +126,19 @@ Connect an ST-Link V2/V3 to `SWD_CONN1` (`SWDIO`, `SWCLK`, GND). The USB-C port 
 ## Safety
 
 This is experimental hardware. Always bench-test with **propellers removed**, use a current-limited supply for first power-up, and verify every voltage rail before connecting sensors or a battery.
+
+## License
+
+Copyright Ruan Santos 2026.
+
+The Colibri H743 hardware (schematics, layout, Gerbers and BOM) is
+licensed under the CERN-OHL-S v2 (`https://ohwr.org/cern_ohl_s_v2.txt`).
+
+This project is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY,
+INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A
+PARTICULAR PURPOSE. Please see the CERN-OHL-S v2 for applicable conditions.
+
+Source Location: `https://github.com/santtos0x1/colibri-h743-fc`
+
+As this is a strongly reciprocal license, distributed modified versions
+must retain this notice and publish their sources under the same license.

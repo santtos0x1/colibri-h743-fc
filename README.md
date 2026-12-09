@@ -8,6 +8,10 @@ Open-hardware, 4-layer flight controller for multirotors and other UAVs, built a
 
 > **Status:** hardware design complete (ERC/DRC clean, JLCPCB DFM check passed). The first prototype batch (v1.0) has not been fabricated yet, and the firmware is still in progress. **Not flight-tested.**
 
+<p align="center">
+  <img src="docs/images/banner.png" alt="Colibri H743 — 4-layer stackup" width="850">
+</p>
+
 ## Highlights
 
 - **STM32H743VIT6** (LQFP-100): Cortex-M7 @ 480 MHz, 2 MB Flash, 1 MB RAM, FPU, 8 MHz external crystal

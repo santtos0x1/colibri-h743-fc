@@ -1,5 +1,7 @@
 # Colibri H743 Flight Controller
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990389.svg)](https://doi.org/10.5281/zenodo.24990389)
+
 <!-- Add a board render or photo here, e.g. docs/images/board-top.png -->
 
 Open-hardware, 4-layer flight controller for multirotors and other UAVs, built around the **STM32H743VIT6** (Arm Cortex-M7 @ 480 MHz). Designed in **KiCad 9** and prepared for assembly at **JLCPCB**.

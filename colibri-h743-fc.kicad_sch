@@ -3749,7 +3749,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Interface_CAN_LIN:MCP2562-E-SN"
+		(symbol "Interface_CAN_LIN:MCP2562-H-MF"
 			(pin_names
 				(offset 1.016)
 			)
@@ -3765,7 +3765,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "MCP2562-E-SN"
+			(property "Value" "MCP2562-H-MF"
 				(at 2.54 8.89 0)
 				(effects
 					(font
@@ -3774,7 +3774,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(property "Footprint" "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm"
 				(at 0 -12.7 0)
 				(effects
 					(font
@@ -3793,7 +3793,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "High-Speed CAN Transceiver, 1Mbps, 5V supply, Vio pin, -40C to +125C, SOIC-8"
+			(property "Description" "High-Speed CAN Transceiver, 1Mbps, 5V supply, Vio pin, -40C to +150C, DFN-8"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3811,7 +3811,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm*"
+			(property "ki_fp_filters" "DFN*1EP*3x3mm*P0.65mm*"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3820,7 +3820,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "MCP2562-E-SN_0_1"
+			(symbol "MCP2562-H-MF_0_1"
 				(rectangle
 					(start -10.16 7.62)
 					(end 10.16 -7.62)
@@ -3833,7 +3833,7 @@
 					)
 				)
 			)
-			(symbol "MCP2562-E-SN_1_1"
+			(symbol "MCP2562-H-MF_1_1"
 				(pin input line
 					(at -12.7 5.08 0)
 					(length 2.54)
@@ -3891,7 +3891,7 @@
 				(pin input line
 					(at -12.7 -5.08 0)
 					(length 2.54)
-					(name "STBY"
+					(name "SHDN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3899,6 +3899,24 @@
 						)
 					)
 					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 -10.16 90)
+					(length 2.54)
+					(name "PAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8651,6 +8669,12 @@
 		(uuid "9cce3235-90b9-404a-a99c-d18b6e42d773")
 	)
 	(junction
+		(at 375.92 227.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a23f19d8-b308-4904-a0f3-bfade4c1010f")
+	)
+	(junction
 		(at 74.93 233.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8883,6 +8907,10 @@
 		(uuid "5ddedb86-c78b-4d04-ac0d-f06da3a36615")
 	)
 	(no_connect
+		(at 175.26 158.75)
+		(uuid "69e0ba00-a585-4608-b613-06f3b0bdc888")
+	)
+	(no_connect
 		(at 175.26 97.79)
 		(uuid "709e69bf-5fde-4984-8c47-5ebb56a91a5f")
 	)
@@ -8987,6 +9015,16 @@
 			(type default)
 		)
 		(uuid "02f11122-4dc5-425f-b9f3-f61ae99237f8")
+	)
+	(wire
+		(pts
+			(xy 373.38 227.33) (xy 375.92 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "052047bc-ec0b-48c5-8ae6-7f8088863e2f")
 	)
 	(wire
 		(pts
@@ -9117,6 +9155,16 @@
 			(type default)
 		)
 		(uuid "0dd60e6a-59d3-4205-bb61-e213ef738857")
+	)
+	(wire
+		(pts
+			(xy 375.92 228.6) (xy 375.92 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1095f02d-ea39-4a6a-9bff-618f4daaacc5")
 	)
 	(wire
 		(pts
@@ -9847,6 +9895,16 @@
 			(type default)
 		)
 		(uuid "63223763-7f36-4f58-a4b4-56654beda9c3")
+	)
+	(wire
+		(pts
+			(xy 363.22 222.25) (xy 363.22 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "643451b4-4957-4df0-b6ff-d7dd3d3bf57f")
 	)
 	(wire
 		(pts
@@ -11446,18 +11504,6 @@
 		)
 		(uuid "05f00de3-4f96-4ebd-a4ec-73025bb088f3")
 	)
-	(label "CAN_STBY"
-		(at 363.22 222.25 270)
-		(effects
-			(font
-				(size 1 1)
-				(italic yes)
-				(color 255 255 255 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "07fdaf2b-81e4-4639-9061-224652c6fdff")
-	)
 	(label "5V"
 		(at 349.25 96.52 180)
 		(effects
@@ -11673,18 +11719,6 @@
 			(justify right bottom)
 		)
 		(uuid "266360d9-3b86-44be-975f-63fbdc114886")
-	)
-	(label "I2C1_SCL"
-		(at 361.95 83.82 180)
-		(effects
-			(font
-				(size 1 1)
-				(italic yes)
-				(color 255 255 255 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "27146760-006f-4e55-b29c-10f2b601c956")
 	)
 	(label "TIM1_CH1_PWM1"
 		(at 332.74 72.39 180)
@@ -12117,18 +12151,6 @@
 		)
 		(uuid "5025ea34-2243-4807-9991-32a387393948")
 	)
-	(label "I2C1_SDA"
-		(at 359.41 86.36 180)
-		(effects
-			(font
-				(size 1 1)
-				(italic yes)
-				(color 255 255 255 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "51ba6f2a-f715-442b-ab6c-7681a34b9aca")
-	)
 	(label "FDCAN2_TX"
 		(at 220.98 140.97 0)
 		(effects
@@ -12236,6 +12258,30 @@
 			(justify left bottom)
 		)
 		(uuid "6514641b-8202-4db5-9f16-7337a4a214e5")
+	)
+	(label "I2C1_SDA"
+		(at 361.95 83.82 180)
+		(effects
+			(font
+				(size 1 1)
+				(italic yes)
+				(color 255 255 255 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "65f2ea24-66d9-4679-a6d6-d5d00404d061")
+	)
+	(label "I2C1_SCL"
+		(at 359.41 86.36 180)
+		(effects
+			(font
+				(size 1 1)
+				(italic yes)
+				(color 255 255 255 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "6620ebb8-b498-4c49-8fae-57537eec0ea3")
 	)
 	(label "3v3"
 		(at 368.3 90.17 0)
@@ -12799,18 +12845,6 @@
 		)
 		(uuid "b7a909d2-d9cd-4ae7-9303-ef05e0473a89")
 	)
-	(label "CAN_STBY"
-		(at 175.26 158.75 180)
-		(effects
-			(font
-				(size 1 1)
-				(italic yes)
-				(color 255 255 255 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "b92f270b-a63e-485f-96e7-9be2b01408ef")
-	)
 	(label "IMU2_MOSI"
 		(at 48.26 50.8 180)
 		(effects
@@ -13281,7 +13315,7 @@
 	(rule_area
 		(polyline
 			(pts
-				(xy 15.24 132.08) (xy 15.24 190.5) (xy 125.73 190.5) (xy 125.73 132.08)
+				(xy 262.89 107.95) (xy 405.13 107.95) (xy 405.13 179.07) (xy 262.89 179.07)
 			)
 			(stroke
 				(width 0)
@@ -13290,67 +13324,7 @@
 			(fill
 				(type none)
 			)
-			(uuid 03ba0789-397f-4849-aa02-2ef53fff3819)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 344.17 180.34) (xy 405.13 180.34) (xy 405.13 251.46) (xy 344.17 251.46)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 1ca00449-3352-43a6-a4ca-7734a888a7a8)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 15.24 251.46) (xy 125.73 251.46) (xy 125.73 193.04) (xy 15.24 193.04) (xy 15.24 196.85) (xy 15.24 198.755)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 48823102-0b83-4b5f-b3bc-78a0770c9d9b)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 262.89 180.34) (xy 262.89 251.46) (xy 342.9 251.46) (xy 342.9 180.34)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 4d2a1dda-5a06-47be-8d45-381ea4044da8)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 125.73 15.24) (xy 15.24 15.24) (xy 15.24 130.81) (xy 125.73 130.81)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 57c01dda-e142-479c-8c87-23c8ca559cfd)
+			(uuid 113cccbb-6bad-49cb-8cee-05da1c924aa9)
 		)
 	)
 	(rule_area
@@ -13365,37 +13339,7 @@
 			(fill
 				(type none)
 			)
-			(uuid 590d437c-f807-498d-8dd8-b6606b9496a0)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 262.89 107.95) (xy 405.13 107.95) (xy 405.13 179.07) (xy 262.89 179.07)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 736712ee-4871-4785-ab17-9ca8661ff671)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 262.89 15.24) (xy 262.89 60.96) (xy 264.16 60.96) (xy 405.13 60.96) (xy 405.13 15.24)
-			)
-			(stroke
-				(width 0)
-				(type dash)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 86af6999-f186-4033-885f-d48d04ecd438)
+			(uuid 4964f8ea-3fb7-4bb9-86b8-93563347fcb4)
 		)
 	)
 	(rule_area
@@ -13410,7 +13354,97 @@
 			(fill
 				(type none)
 			)
-			(uuid d4f6166a-a25b-4fb4-b9d8-30c20790849b)
+			(uuid 531f5536-ff19-4361-8d30-d3e7caf96db8)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 125.73 15.24) (xy 15.24 15.24) (xy 15.24 130.81) (xy 125.73 130.81)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 6a3d2ab2-521a-4ce2-8eab-f715cd01ee64)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 15.24 251.46) (xy 125.73 251.46) (xy 125.73 193.04) (xy 15.24 193.04) (xy 15.24 196.85) (xy 15.24 198.755)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 79b702bd-9ffc-461b-a268-ca3886372ddd)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 262.89 15.24) (xy 262.89 60.96) (xy 264.16 60.96) (xy 405.13 60.96) (xy 405.13 15.24)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 8f217f8a-adea-4b86-a226-9c71c12b7707)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 262.89 180.34) (xy 262.89 251.46) (xy 342.9 251.46) (xy 342.9 180.34)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid a0ac7e3c-3619-4804-99cf-9f72756720c2)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 15.24 132.08) (xy 15.24 190.5) (xy 125.73 190.5) (xy 125.73 132.08)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid bebc6aaa-81ed-4588-8958-ee50877ace63)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 344.17 180.34) (xy 405.13 180.34) (xy 405.13 251.46) (xy 344.17 251.46)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid fb3287b7-7e6e-47fb-8c3e-b8f6b2f726bd)
 		)
 	)
 	(symbol
@@ -14939,6 +14973,71 @@
 			(project "colibri-h743-fc"
 				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
 					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 363.22 226.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1c2d5f5a-46c6-48eb-8340-0dce0d629f1c")
+		(property "Reference" "#PWR063"
+			(at 363.22 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 363.22 229.616 0)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 363.22 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 363.22 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 363.22 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "01b5986a-09e4-441e-90c3-94b32d68cc59")
+		)
+		(instances
+			(project "colibri-h743-fc"
+				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -17040,7 +17139,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Interface_CAN_LIN:MCP2562-E-SN")
+		(lib_id "Interface_CAN_LIN:MCP2562-H-MF")
 		(at 375.92 217.17 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17057,7 +17156,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MCP2562-E-SN"
+		(property "Value" "MCP2562-H-MF"
 			(at 378.968 229.87 0)
 			(effects
 				(font
@@ -17066,7 +17165,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm"
 			(at 375.92 229.87 0)
 			(effects
 				(font
@@ -17085,7 +17184,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "High-Speed CAN Transceiver, 1Mbps, 5V supply, Vio pin, -40C to +125C, SOIC-8"
+		(property "Description" "High-Speed CAN Transceiver, 1Mbps, 5V supply, Vio pin, -40C to +150C, DFN-8"
 			(at 375.92 217.17 0)
 			(effects
 				(font
@@ -17117,6 +17216,9 @@
 		)
 		(pin "2"
 			(uuid "d8d47a36-9866-4b36-a067-4c4c882663a4")
+		)
+		(pin "9"
+			(uuid "231a0f99-4a03-49f3-bca2-9045bbc6bfc1")
 		)
 		(instances
 			(project ""
@@ -19918,7 +20020,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 375.92 227.33 0)
+		(at 375.92 228.6 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -19926,7 +20028,7 @@
 		(dnp no)
 		(uuid "7730a170-97fa-40a3-b88b-2a1612640eb9")
 		(property "Reference" "#PWR01"
-			(at 375.92 233.68 0)
+			(at 375.92 234.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19935,7 +20037,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 375.92 230.886 0)
+			(at 375.92 232.156 0)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -19943,7 +20045,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 375.92 227.33 0)
+			(at 375.92 228.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19952,7 +20054,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 375.92 227.33 0)
+			(at 375.92 228.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19961,7 +20063,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 375.92 227.33 0)
+			(at 375.92 228.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21723,7 +21825,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Card:microSD_HC_Hirose_DM3D-SF"
+		(property "Footprint" "Connector_Card:microSD_HC_Molex_47219-2001"
 			(at 265.43 48.26 0)
 			(effects
 				(font

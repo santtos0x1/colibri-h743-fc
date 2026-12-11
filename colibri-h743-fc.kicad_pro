@@ -263,7 +263,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "V1.0"
+      "sch_revision": "V2.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -781,7 +781,7 @@
         "uuid": "f766ece3-5868-432b-be4f-4040be78a5bc"
       }
     ],
-    "used_designators": "I2C4_CONN2,SWD_CONN1",
+    "used_designators": "#FLG5,#PWR60,#PWR71-77,C37-43,D6,I2C4_CONN2,L3,R25,R29-33,SWD_CONN1,U9",
     "variants": []
   },
   "sheets": [

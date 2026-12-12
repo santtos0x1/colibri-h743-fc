@@ -9199,6 +9199,19 @@
 		)
 		(uuid "97756ef3-83f9-4951-a887-a3441279f7e2")
 	)
+	(text "Pads"
+		(exclude_from_sim no)
+		(at 542.036 90.932 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.508)
+				(bold yes)
+				(color 255 7 28 1)
+			)
+		)
+		(uuid "990e293f-8916-4c47-a968-14c35e676095")
+	)
 	(text "A placa conta com um conector de cartão SD\npara salvar logs de voos"
 		(exclude_from_sim no)
 		(at 404.114 57.658 0)
@@ -9587,7 +9600,7 @@
 		(uuid "b7a0ebb4-40c9-4cd7-8941-7054a191d2b0")
 	)
 	(junction
-		(at 293.37 215.9)
+		(at 285.75 214.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c0d1e51a-325a-43f6-9bea-cfcc11c41a84")
@@ -9683,7 +9696,7 @@
 		(uuid "f4e9ab14-ac28-4862-ae3c-5e3ec5629c43")
 	)
 	(junction
-		(at 313.69 215.9)
+		(at 306.07 214.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f6dde75c-6beb-42db-bbf1-e1358320aa62")
@@ -10524,7 +10537,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 226.06) (xy 173.99 226.06)
+			(xy 171.45 215.9) (xy 172.72 215.9)
 		)
 		(stroke
 			(width 0)
@@ -10561,6 +10574,16 @@
 			(type default)
 		)
 		(uuid "40fe3c7e-d1d1-4cff-946b-68d5e4af0277")
+	)
+	(wire
+		(pts
+			(xy 189.23 215.9) (xy 185.42 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41125a76-854a-4b33-86ee-83b0e331f32e")
 	)
 	(wire
 		(pts
@@ -10624,7 +10647,7 @@
 	)
 	(wire
 		(pts
-			(xy 293.37 209.55) (xy 293.37 215.9)
+			(xy 285.75 208.28) (xy 285.75 214.63)
 		)
 		(stroke
 			(width 0)
@@ -10944,16 +10967,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 215.9) (xy 173.99 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6646d8f3-f02c-41a1-b053-7ea52a061e66")
-	)
-	(wire
-		(pts
 			(xy 519.43 67.31) (xy 519.43 55.88)
 		)
 		(stroke
@@ -11134,7 +11147,7 @@
 	)
 	(wire
 		(pts
-			(xy 313.69 215.9) (xy 317.5 215.9)
+			(xy 306.07 214.63) (xy 309.88 214.63)
 		)
 		(stroke
 			(width 0)
@@ -11314,7 +11327,7 @@
 	)
 	(wire
 		(pts
-			(xy 373.38 67.31) (xy 373.38 69.85)
+			(xy 435.61 92.71) (xy 435.61 95.25)
 		)
 		(stroke
 			(width 0)
@@ -11364,7 +11377,7 @@
 	)
 	(wire
 		(pts
-			(xy 293.37 215.9) (xy 294.64 215.9)
+			(xy 285.75 214.63) (xy 287.02 214.63)
 		)
 		(stroke
 			(width 0)
@@ -11434,16 +11447,6 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 226.06) (xy 185.42 226.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b3f33a6-91e5-4d51-b217-a4a6934d3da8")
-	)
-	(wire
-		(pts
 			(xy 175.26 173.99) (xy 162.56 173.99)
 		)
 		(stroke
@@ -11471,6 +11474,16 @@
 			(type default)
 		)
 		(uuid "8dc20575-64b7-44c0-9cc8-b05d90c14962")
+	)
+	(wire
+		(pts
+			(xy 523.24 74.93) (xy 525.78 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8df405ba-3287-43b2-934a-5fd3a52e70ef")
 	)
 	(wire
 		(pts
@@ -11704,16 +11717,6 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 215.9) (xy 185.42 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a439f0fb-63ca-4334-906c-da720d722514")
-	)
-	(wire
-		(pts
 			(xy 523.24 46.99) (xy 523.24 48.26)
 		)
 		(stroke
@@ -11924,7 +11927,7 @@
 	)
 	(wire
 		(pts
-			(xy 367.03 68.58) (xy 367.03 69.85)
+			(xy 429.26 93.98) (xy 429.26 95.25)
 		)
 		(stroke
 			(width 0)
@@ -12004,7 +12007,7 @@
 	)
 	(wire
 		(pts
-			(xy 313.69 210.82) (xy 313.69 215.9)
+			(xy 306.07 209.55) (xy 306.07 214.63)
 		)
 		(stroke
 			(width 0)
@@ -12184,7 +12187,7 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 215.9) (xy 293.37 215.9)
+			(xy 283.21 214.63) (xy 285.75 214.63)
 		)
 		(stroke
 			(width 0)
@@ -12514,6 +12517,16 @@
 	)
 	(wire
 		(pts
+			(xy 309.88 227.33) (xy 312.42 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2270f7d-7e61-422d-998e-947dea5c6820")
+	)
+	(wire
+		(pts
 			(xy 146.05 85.09) (xy 154.94 85.09)
 		)
 		(stroke
@@ -12684,7 +12697,7 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 215.9) (xy 313.69 215.9)
+			(xy 302.26 214.63) (xy 306.07 214.63)
 		)
 		(stroke
 			(width 0)
@@ -12806,9 +12819,9 @@
 		(at 220.98 110.49 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -12818,9 +12831,9 @@
 		(at 275.59 96.52 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -12830,9 +12843,9 @@
 		(at 175.26 168.91 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -12842,9 +12855,9 @@
 		(at 220.98 171.45 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -12854,9 +12867,9 @@
 		(at 293.37 95.25 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -12866,9 +12879,9 @@
 		(at 363.22 214.63 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -12878,9 +12891,9 @@
 		(at 350.52 96.52 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -12890,9 +12903,9 @@
 		(at 309.88 69.85 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -12902,9 +12915,9 @@
 		(at 48.26 48.26 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -12914,9 +12927,9 @@
 		(at 220.98 146.05 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -12926,9 +12939,9 @@
 		(at 31.75 212.09 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -12938,9 +12951,9 @@
 		(at 325.12 91.44 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -12950,9 +12963,9 @@
 		(at 135.89 215.9 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -12962,9 +12975,9 @@
 		(at 317.5 45.72 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -12974,21 +12987,21 @@
 		(at 158.75 133.35 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
 		(uuid "1201dfbb-222f-4d3e-a266-04579f12d643")
 	)
 	(label "TIM1_CH3"
-		(at 373.38 67.31 180)
+		(at 435.61 92.71 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -12998,9 +13011,9 @@
 		(at 389.89 30.48 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13010,9 +13023,9 @@
 		(at 220.98 64.77 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13022,9 +13035,9 @@
 		(at 220.98 135.89 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13034,9 +13047,9 @@
 		(at 354.33 33.02 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13046,9 +13059,9 @@
 		(at 220.98 143.51 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13058,9 +13071,9 @@
 		(at 337.82 68.58 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13070,9 +13083,9 @@
 		(at 369.57 92.71 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13082,9 +13095,9 @@
 		(at 154.94 135.89 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13094,9 +13107,9 @@
 		(at 281.94 69.85 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13106,9 +13119,9 @@
 		(at 220.98 156.21 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13118,9 +13131,9 @@
 		(at 175.26 166.37 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13130,9 +13143,9 @@
 		(at 313.69 90.17 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13142,9 +13155,9 @@
 		(at 327.66 73.66 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13154,8 +13167,8 @@
 		(at 88.9 214.63 270)
 		(effects
 			(font
-				(size 1 1)
-				(color 255 255 255 1)
+				(size 0.762 0.762)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13165,9 +13178,9 @@
 		(at 381 33.02 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13177,21 +13190,21 @@
 		(at 214.63 40.64 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
 		(uuid "28bddff0-9cc8-49b6-ba2a-4277d73c3b82")
 	)
 	(label "5V"
-		(at 523.24 45.72 0)
+		(at 523.24 45.72 90)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13201,9 +13214,9 @@
 		(at 365.76 41.91 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13213,9 +13226,9 @@
 		(at 378.46 96.52 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13225,9 +13238,9 @@
 		(at 334.01 96.52 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13237,9 +13250,9 @@
 		(at 88.9 204.47 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13249,9 +13262,9 @@
 		(at 316.23 87.63 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13261,9 +13274,9 @@
 		(at 220.98 181.61 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13273,9 +13286,9 @@
 		(at 189.23 40.64 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13285,9 +13298,9 @@
 		(at 220.98 128.27 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13297,9 +13310,9 @@
 		(at 375.92 201.93 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13309,9 +13322,9 @@
 		(at 220.98 113.03 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13321,9 +13334,9 @@
 		(at 82.55 165.1 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13333,9 +13346,9 @@
 		(at 106.68 233.68 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13345,9 +13358,9 @@
 		(at 364.49 44.45 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13357,9 +13370,9 @@
 		(at 86.36 80.01 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13369,9 +13382,9 @@
 		(at 82.55 160.02 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13381,21 +13394,21 @@
 		(at 304.8 74.93 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
 		(uuid "3ee8a32a-cd4e-45a7-86e0-350d7793cdf3")
 	)
 	(label "3v3"
-		(at 393.7 72.39 180)
+		(at 473.71 95.25 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13405,9 +13418,9 @@
 		(at 220.98 100.33 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13417,9 +13430,9 @@
 		(at 166.37 74.93 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13429,9 +13442,9 @@
 		(at 358.14 88.9 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13441,9 +13454,9 @@
 		(at 220.98 69.85 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13453,9 +13466,9 @@
 		(at 392.43 95.25 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13465,9 +13478,9 @@
 		(at 54.61 214.63 90)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13477,9 +13490,9 @@
 		(at 335.28 69.85 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13489,9 +13502,9 @@
 		(at 48.26 110.49 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13501,9 +13514,9 @@
 		(at 220.98 115.57 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13513,9 +13526,9 @@
 		(at 49.53 214.63 90)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13525,9 +13538,9 @@
 		(at 205.74 40.64 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13537,9 +13550,9 @@
 		(at 223.52 40.64 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13549,9 +13562,9 @@
 		(at 339.09 91.44 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13561,21 +13574,21 @@
 		(at 220.98 140.97 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
 		(uuid "5769d708-c402-4112-8849-67bd6686a334")
 	)
 	(label "3v3"
-		(at 317.5 215.9 0)
+		(at 309.88 214.63 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13585,9 +13598,9 @@
 		(at 308.61 95.25 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13597,9 +13610,9 @@
 		(at 322.58 76.2 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13609,9 +13622,9 @@
 		(at 96.52 209.55 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13621,9 +13634,9 @@
 		(at 220.98 87.63 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13633,9 +13646,9 @@
 		(at 60.96 149.86 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13645,9 +13658,9 @@
 		(at 220.98 118.11 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13657,9 +13670,9 @@
 		(at 363.22 83.82 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13669,9 +13682,9 @@
 		(at 360.68 86.36 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13681,9 +13694,9 @@
 		(at 369.57 90.17 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13693,9 +13706,9 @@
 		(at 220.98 133.35 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13705,9 +13718,9 @@
 		(at 389.89 44.45 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13717,8 +13730,8 @@
 		(at 220.98 92.71 0)
 		(effects
 			(font
-				(size 1 1)
-				(color 255 255 255 1)
+				(size 0.762 0.762)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13728,9 +13741,9 @@
 		(at 354.33 41.91 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13740,9 +13753,9 @@
 		(at 179.07 40.64 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13752,9 +13765,9 @@
 		(at 168.91 40.64 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13764,9 +13777,9 @@
 		(at 317.5 33.02 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13776,9 +13789,9 @@
 		(at 175.26 105.41 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13788,9 +13801,9 @@
 		(at 237.49 158.75 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13800,9 +13813,9 @@
 		(at 396.24 213.36 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13812,21 +13825,21 @@
 		(at 317.5 48.26 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
 		(uuid "77111633-5512-4193-992b-53044d560dd9")
 	)
-	(label "TIM17_CH1_LED"
+	(label "TIM17_CH1"
 		(at 220.98 125.73 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13836,9 +13849,9 @@
 		(at 379.73 130.81 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13848,9 +13861,9 @@
 		(at 317.5 38.1 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13860,9 +13873,9 @@
 		(at 48.26 102.87 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13872,9 +13885,9 @@
 		(at 298.45 88.9 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13884,9 +13897,9 @@
 		(at 284.48 67.31 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13896,9 +13909,9 @@
 		(at 355.6 219.71 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13908,9 +13921,9 @@
 		(at 327.66 35.56 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13920,21 +13933,21 @@
 		(at 317.5 30.48 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
 		(uuid "88f6501b-aea4-4fc3-a5be-1cebc2711a9a")
 	)
 	(label "TIM4_CH4"
-		(at 367.03 68.58 180)
+		(at 429.26 93.98 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13944,21 +13957,21 @@
 		(at 220.98 97.79 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
 		(uuid "8c4ebee2-5c0e-4448-b983-8eae22a9fe9c")
 	)
 	(label "LED_STATUS"
-		(at 185.42 226.06 0)
+		(at 189.23 215.9 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13968,9 +13981,9 @@
 		(at 280.67 90.17 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -13980,9 +13993,9 @@
 		(at 523.24 35.56 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -13992,9 +14005,9 @@
 		(at 198.12 40.64 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14004,9 +14017,9 @@
 		(at 220.98 168.91 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14016,9 +14029,9 @@
 		(at 175.26 107.95 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14028,33 +14041,33 @@
 		(at 312.42 67.31 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
 		(uuid "94e718a5-d645-4844-bcfc-9b174da692f9")
 	)
 	(label "5V"
-		(at 290.83 215.9 180)
+		(at 283.21 214.63 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
 		(uuid "9aac8d3f-1969-4406-9a1f-2f87e42037b0")
 	)
 	(label "5V"
-		(at 388.62 72.39 180)
+		(at 468.63 95.25 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14064,9 +14077,9 @@
 		(at 392.43 33.02 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14076,9 +14089,9 @@
 		(at 220.98 176.53 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14088,9 +14101,9 @@
 		(at 300.99 86.36 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14100,9 +14113,9 @@
 		(at 220.98 138.43 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14112,21 +14125,21 @@
 		(at 220.98 130.81 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
 		(uuid "a3cda71a-306d-4d28-b1cc-6fa0c15cf6f9")
 	)
 	(label "9V"
-		(at 383.54 72.39 180)
+		(at 463.55 95.25 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14136,9 +14149,9 @@
 		(at 355.6 91.44 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14148,20 +14161,32 @@
 		(at 175.26 148.59 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
 		(uuid "a98935c8-754b-41c2-a686-62a850613e9f")
 	)
+	(label "3v3"
+		(at 309.88 227.33 180)
+		(effects
+			(font
+				(size 0.762 0.762)
+				(italic yes)
+				(color 0 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "a9f774d7-b6fc-472d-86fd-0c371fe6fd13")
+	)
 	(label "USB_DP_MCU"
 		(at 220.98 95.25 0)
 		(effects
 			(font
-				(size 1 1)
-				(color 255 255 255 1)
+				(size 0.762 0.762)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14171,9 +14196,9 @@
 		(at 151.13 215.9 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14183,9 +14208,9 @@
 		(at 383.54 90.17 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14195,9 +14220,9 @@
 		(at 82.55 162.56 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14207,21 +14232,21 @@
 		(at 220.98 85.09 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
 		(uuid "b03569b9-72c4-42ad-899d-f8cb99041b87")
 	)
 	(label "TIM4_CH3"
-		(at 360.68 69.85 180)
+		(at 422.91 95.25 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14231,9 +14256,9 @@
 		(at 276.86 74.93 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14243,9 +14268,9 @@
 		(at 48.26 53.34 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14255,21 +14280,33 @@
 		(at 175.26 146.05 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
 		(uuid "b4bc4d03-28c5-43c2-bdea-bb78f291436f")
 	)
+	(label "5V"
+		(at 523.24 74.93 180)
+		(effects
+			(font
+				(size 0.762 0.762)
+				(italic yes)
+				(color 0 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "b60addcd-81b3-4337-8b2e-88b7a200a85c")
+	)
 	(label "USB_VBUS"
 		(at 92.71 233.68 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14279,9 +14316,9 @@
 		(at 21.59 218.44 90)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14291,21 +14328,33 @@
 		(at 381 41.91 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
 		(uuid "b7a909d2-d9cd-4ae7-9303-ef05e0473a89")
 	)
+	(label "TIM17_CH1"
+		(at 415.29 95.25 180)
+		(effects
+			(font
+				(size 0.762 0.762)
+				(italic yes)
+				(color 0 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "b9a3885e-6613-472a-9bf3-c20b94b6c964")
+	)
 	(label "IMU2_MOSI"
 		(at 48.26 50.8 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14315,9 +14364,9 @@
 		(at 91.44 204.47 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14327,9 +14376,9 @@
 		(at 341.63 88.9 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14339,9 +14388,9 @@
 		(at 220.98 173.99 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14351,9 +14400,9 @@
 		(at 220.98 80.01 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14363,21 +14412,33 @@
 		(at 332.74 71.12 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
 		(uuid "c2663392-cf22-4491-8cf0-b39446772d66")
 	)
+	(label "5V"
+		(at 447.04 95.25 180)
+		(effects
+			(font
+				(size 0.762 0.762)
+				(italic yes)
+				(color 0 0 0 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "c2e92ca9-ba83-49a0-b411-995931c7022f")
+	)
 	(label "SWCLK"
 		(at 327.66 88.9 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14387,9 +14448,9 @@
 		(at 220.98 67.31 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14399,9 +14460,9 @@
 		(at 86.36 22.86 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14411,9 +14472,9 @@
 		(at 82.55 167.64 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14423,9 +14484,9 @@
 		(at 48.26 105.41 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14435,9 +14496,9 @@
 		(at 220.98 123.19 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14447,9 +14508,9 @@
 		(at 220.98 77.47 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14459,9 +14520,9 @@
 		(at 175.26 161.29 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14471,9 +14532,9 @@
 		(at 379.73 140.97 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14483,9 +14544,9 @@
 		(at 363.22 212.09 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14495,9 +14556,9 @@
 		(at 386.08 87.63 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14507,9 +14568,9 @@
 		(at 220.98 166.37 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14519,9 +14580,9 @@
 		(at 396.24 220.98 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14531,9 +14592,9 @@
 		(at 48.26 55.88 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14543,9 +14604,9 @@
 		(at 175.26 163.83 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14555,33 +14616,21 @@
 		(at 175.26 130.81 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
 		(uuid "e0d81b58-d507-4464-86fd-b1f078c48540")
 	)
-	(label "TIM17_CH1_LED"
-		(at 185.42 215.9 0)
-		(effects
-			(font
-				(size 1 1)
-				(italic yes)
-				(color 255 255 255 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "e2bc4ac0-dfa3-4acc-9c04-9e41e6fb167b")
-	)
 	(label "UART8_GPS_TX"
 		(at 175.26 90.17 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14591,9 +14640,9 @@
 		(at 365.76 33.02 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14603,9 +14652,9 @@
 		(at 392.43 41.91 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14615,8 +14664,8 @@
 		(at 91.44 214.63 270)
 		(effects
 			(font
-				(size 1 1)
-				(color 255 255 255 1)
+				(size 0.762 0.762)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14626,9 +14675,9 @@
 		(at 220.98 120.65 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14638,9 +14687,9 @@
 		(at 48.26 107.95 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14650,9 +14699,9 @@
 		(at 220.98 72.39 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14662,9 +14711,9 @@
 		(at 220.98 90.17 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14674,9 +14723,9 @@
 		(at 325.12 74.93 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14686,9 +14735,9 @@
 		(at 154.94 67.31 90)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14698,9 +14747,9 @@
 		(at 317.5 43.18 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14710,9 +14759,9 @@
 		(at 330.2 72.39 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14722,9 +14771,9 @@
 		(at 393.7 90.17 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14734,9 +14783,9 @@
 		(at 283.21 87.63 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14746,9 +14795,9 @@
 		(at 363.22 29.21 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14758,9 +14807,9 @@
 		(at 220.98 179.07 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14770,9 +14819,9 @@
 		(at 220.98 82.55 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify left bottom)
 		)
@@ -14782,9 +14831,9 @@
 		(at 175.26 87.63 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 0.762 0.762)
 				(italic yes)
-				(color 255 255 255 1)
+				(color 0 0 0 1)
 			)
 			(justify right bottom)
 		)
@@ -14959,6 +15008,25 @@
 				(type none)
 			)
 			(uuid "bebc6aaa-81ed-4588-8958-ee50877ace63")
+		)
+	)
+	(rule_area
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(polyline
+			(pts
+				(xy 406.4 87.63) (xy 406.4 106.68) (xy 548.64 106.68) (xy 548.64 87.63)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid "de2b5a7b-9921-4531-a3a9-1f5d13cc7fa3")
 		)
 	)
 	(rule_area
@@ -15212,6 +15280,96 @@
 			(project "colibri-h743-fc"
 				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 321.31 227.33 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "03fff45e-1058-4172-b6b2-600cbcb3252d")
+		(property "Reference" "D7"
+			(at 323.088 232.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 323.088 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+			(at 321.31 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 321.31 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 321.31 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 321.31 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "dafedc38-20cf-41f5-9932-42ec21790ca8")
+		)
+		(pin "1"
+			(uuid "f849a573-3c3f-48aa-9eaf-a8c7b3496a82")
+		)
+		(instances
+			(project "colibri-h743-fc"
+				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -15537,7 +15695,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 383.54 77.47 90)
+		(at 463.55 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15547,7 +15705,7 @@
 		(dnp no)
 		(uuid "090c490e-5366-4ac8-973d-2b5965378661")
 		(property "Reference" "9V_PAD1"
-			(at 382.27 78.6129 90)
+			(at 462.28 101.4729 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15559,7 +15717,7 @@
 			)
 		)
 		(property "Value" "9V_PAD"
-			(at 381.508 78.8669 90)
+			(at 461.518 101.7269 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15570,7 +15728,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 383.54 77.47 0)
+			(at 463.55 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15581,7 +15739,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 383.54 77.47 0)
+			(at 463.55 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15592,7 +15750,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 383.54 77.47 0)
+			(at 463.55 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15775,7 +15933,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 367.03 74.93 90)
+		(at 429.26 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15785,7 +15943,7 @@
 		(dnp no)
 		(uuid "09e6ef58-7ed8-4c72-aebc-b4c2fb1f6128")
 		(property "Reference" "AUX2_PAD1"
-			(at 365.76 76.0729 90)
+			(at 427.99 101.4729 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15797,7 +15955,7 @@
 			)
 		)
 		(property "Value" "AUX2_PAD"
-			(at 363.982 76.3269 90)
+			(at 426.212 101.7269 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15808,7 +15966,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 367.03 74.93 0)
+			(at 429.26 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15819,7 +15977,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 367.03 74.93 0)
+			(at 429.26 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15830,7 +15988,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 367.03 74.93 0)
+			(at 429.26 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16254,6 +16412,87 @@
 			(project "colibri-h743-fc"
 				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
 					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 314.96 227.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0ea6e277-8e00-4a34-8916-b9283a7966df")
+		(property "Reference" "R34"
+			(at 314.071 225.679 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "330R"
+			(at 313.817 224.663 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 314.96 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 314.96 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "620d7cdd-5c68-4af2-9e42-e53cbf9fed4a")
+		)
+		(pin "1"
+			(uuid "1634b511-26b8-4c66-a293-686ee2cf4cf0")
+		)
+		(instances
+			(project "colibri-h743-fc"
+				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -17260,87 +17499,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 170.18 226.06 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1b1685d2-764e-41b8-a9dd-609ddea1c81b")
-		(property "Reference" "R10"
-			(at 171.069 227.711 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "330R"
-			(at 171.323 228.727 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 170.18 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 170.18 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fe76ed73-fe30-43fe-b4ad-e43c20f9713d")
-		)
-		(pin "1"
-			(uuid "d8b988a7-a153-4a8c-bcfe-c4351d5d46fb")
-		)
-		(instances
-			(project "colibri-h743-fc"
-				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 363.22 226.06 0)
 		(unit 1)
@@ -17419,7 +17577,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 360.68 74.93 90)
+		(at 422.91 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17429,7 +17587,7 @@
 		(dnp no)
 		(uuid "1c688879-a766-407a-b50c-bdd67d98ea1d")
 		(property "Reference" "AUX1_PAD1"
-			(at 359.41 76.0729 90)
+			(at 421.64 101.4729 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17441,7 +17599,7 @@
 			)
 		)
 		(property "Value" "AUX1_PAD"
-			(at 357.632 76.3269 90)
+			(at 419.862 101.7269 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17452,7 +17610,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 360.68 74.93 0)
+			(at 422.91 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17463,7 +17621,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 360.68 74.93 0)
+			(at 422.91 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17474,7 +17632,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 360.68 74.93 0)
+			(at 422.91 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17572,96 +17730,6 @@
 			(project "colibri-h743-fc"
 				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
 					(reference "C9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 177.8 215.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1dd9444b-1040-430e-bccc-39f2bb889ac9")
-		(property "Reference" "D3"
-			(at 176.022 210.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LED"
-			(at 176.022 213.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
-			(at 177.8 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 177.8 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 177.8 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fbd5a45e-9e42-48b2-a5e6-b6e613402d94")
-		)
-		(pin "1"
-			(uuid "198f150b-3e77-4fb3-8acc-a0e1a9887f26")
-		)
-		(instances
-			(project "colibri-h743-fc"
-				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
-					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -18884,7 +18952,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 388.62 77.47 90)
+		(at 468.63 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18894,7 +18962,7 @@
 		(dnp no)
 		(uuid "2f4076e0-d515-4676-aaf7-9dba37a14a1d")
 		(property "Reference" "5V_PAD1"
-			(at 387.35 78.6129 90)
+			(at 467.36 101.4729 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18906,7 +18974,7 @@
 			)
 		)
 		(property "Value" "5V_PAD"
-			(at 386.588 78.8669 90)
+			(at 466.598 101.7269 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18917,7 +18985,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 388.62 77.47 0)
+			(at 468.63 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18928,7 +18996,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 388.62 77.47 0)
+			(at 468.63 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18939,7 +19007,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 388.62 77.47 0)
+			(at 468.63 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19041,7 +19109,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 293.37 207.01 0)
+		(at 285.75 205.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19051,7 +19119,7 @@
 		(dnp no)
 		(uuid "2fedc930-18f2-41fc-a0e7-6522149866ca")
 		(property "Reference" "C33"
-			(at 297.434 205.486 0)
+			(at 289.814 204.216 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19062,7 +19130,7 @@
 			)
 		)
 		(property "Value" "4.7uF 10v"
-			(at 295.91 207.264 0)
+			(at 288.29 205.994 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19073,7 +19141,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 293.37 207.01 0)
+			(at 285.75 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19084,7 +19152,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 293.37 207.01 0)
+			(at 285.75 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19095,7 +19163,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 293.37 207.01 0)
+			(at 285.75 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20074,7 +20142,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 293.37 204.47 180)
+		(at 285.75 203.2 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20084,7 +20152,7 @@
 		(dnp no)
 		(uuid "370a9f61-cc62-4c57-9731-71e62e49f53e")
 		(property "Reference" "#PWR057"
-			(at 293.37 198.12 0)
+			(at 285.75 196.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20095,7 +20163,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 293.624 200.66 0)
+			(at 286.004 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20105,7 +20173,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 293.37 204.47 0)
+			(at 285.75 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20116,7 +20184,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 293.37 204.47 0)
+			(at 285.75 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20127,7 +20195,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 293.37 204.47 0)
+			(at 285.75 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20411,7 +20479,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 167.64 226.06 270)
+		(at 171.45 215.9 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20422,7 +20490,7 @@
 		(fields_autoplaced yes)
 		(uuid "3bb4a980-484b-4259-a0e5-389e4685bfe9")
 		(property "Reference" "#PWR023"
-			(at 161.29 226.06 0)
+			(at 165.1 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20433,7 +20501,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 163.83 226.06 90)
+			(at 167.64 215.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20444,7 +20512,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 167.64 226.06 0)
+			(at 171.45 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20455,7 +20523,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 167.64 226.06 0)
+			(at 171.45 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20466,7 +20534,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 167.64 226.06 0)
+			(at 171.45 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20561,6 +20629,85 @@
 			(project "colibri-h743-fc"
 				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
 					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 415.29 100.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e7baf11-ae8d-4dbe-b72d-bbe41b5c5581")
+		(property "Reference" "SERVO_PAD1"
+			(at 414.02 101.4729 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SERVO_PAD"
+			(at 412.242 101.7269 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 415.29 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 415.29 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 415.29 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e6f252db-c64f-4233-a40e-f2d340d658d1")
+		)
+		(instances
+			(project "colibri-h743-fc"
+				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
+					(reference "SERVO_PAD1")
 					(unit 1)
 				)
 			)
@@ -21120,7 +21267,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 302.26 223.52 0)
+		(at 294.64 222.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21130,7 +21277,7 @@
 		(dnp no)
 		(uuid "46f9a96c-d989-4833-af5a-912f6b45acb7")
 		(property "Reference" "#PWR044"
-			(at 302.26 229.87 0)
+			(at 294.64 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21141,7 +21288,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 301.244 227.33 0)
+			(at 293.624 226.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21152,7 +21299,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 302.26 223.52 0)
+			(at 294.64 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21163,7 +21310,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 302.26 223.52 0)
+			(at 294.64 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21174,7 +21321,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 302.26 223.52 0)
+			(at 294.64 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21191,6 +21338,84 @@
 			(project "colibri-h743-fc"
 				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
 					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 538.48 74.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "474c31cb-e059-4f95-b6d9-68e00793bde0")
+		(property "Reference" "#PWR083"
+			(at 544.83 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 542.036 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 538.48 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 538.48 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 538.48 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f79356a7-1d73-4983-b279-ad9c97f61e08")
+		)
+		(instances
+			(project "colibri-h743-fc"
+				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -22299,6 +22524,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 182.88 215.9 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "58220e94-9c15-4235-be03-cc2647c06771")
+		(property "Reference" "R10"
+			(at 183.769 217.551 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "330R"
+			(at 184.023 218.567 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 182.88 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 182.88 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c465f357-d9cf-4d06-ae14-33d0b6d08bad")
+		)
+		(pin "1"
+			(uuid "3ddfea14-bee8-4818-9c8d-d9db3239373f")
+		)
+		(instances
+			(project "colibri-h743-fc"
+				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 515.62 58.42 0)
 		(unit 1)
@@ -22452,6 +22758,87 @@
 			(project "colibri-h743-fc"
 				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 528.32 74.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "599d1a5d-f6e1-4ff6-ae4d-ee2fa6f4e1ca")
+		(property "Reference" "R35"
+			(at 527.431 73.279 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "330R"
+			(at 527.177 72.263 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 528.32 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 528.32 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 528.32 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bb7e23a3-7775-44de-acdf-959a3622e410")
+		)
+		(pin "1"
+			(uuid "67c4adea-7903-47d3-b65c-c8b948bafdd1")
+		)
+		(instances
+			(project "colibri-h743-fc"
+				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -22924,87 +23311,6 @@
 			(project "colibri-h743-fc"
 				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
 					(reference "#PWR042")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 170.18 215.9 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "675643f6-c812-40a0-927f-c10a14424fbe")
-		(property "Reference" "R13"
-			(at 171.069 217.551 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "330R"
-			(at 171.323 218.567 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 170.18 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 170.18 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b54dec16-1128-43eb-8985-6897cd6acf76")
-		)
-		(pin "1"
-			(uuid "44480612-bc70-4271-b0de-6e7554498ea9")
-		)
-		(instances
-			(project "colibri-h743-fc"
-				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
-					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -23807,7 +24113,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 378.46 77.47 90)
+		(at 457.2 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23817,7 +24123,7 @@
 		(dnp no)
 		(uuid "7103c752-8c8a-4983-b0fa-8929cc0a61ac")
 		(property "Reference" "GND_PAD2"
-			(at 377.19 78.6129 90)
+			(at 455.93 101.4729 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23829,7 +24135,7 @@
 			)
 		)
 		(property "Value" "GND_PAD"
-			(at 376.428 78.8669 90)
+			(at 455.168 101.7269 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23840,7 +24146,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 378.46 77.47 0)
+			(at 457.2 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23851,7 +24157,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 378.46 77.47 0)
+			(at 457.2 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23862,7 +24168,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 378.46 77.47 0)
+			(at 457.2 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24316,6 +24622,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 440.69 95.25 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "80b7d159-9408-4510-ab76-b4dd1fbd77b5")
+		(property "Reference" "#PWR081"
+			(at 440.69 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 442.976 94.742 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 440.69 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 440.69 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 440.69 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ade4da25-1679-4d4c-8e00-95dd18f7a73a")
+		)
+		(instances
+			(project "colibri-h743-fc"
+				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
+					(reference "#PWR081")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 203.2 201.93 90)
 		(unit 1)
@@ -24470,6 +24854,84 @@
 			(project "colibri-h743-fc"
 				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
 					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 325.12 227.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "83e63448-83c3-40d5-8fe3-3326e743493e")
+		(property "Reference" "#PWR082"
+			(at 331.47 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 328.676 227.33 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 325.12 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 325.12 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 325.12 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "973639e0-a772-48e7-b37d-806237316bf9")
+		)
+		(instances
+			(project "colibri-h743-fc"
+				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -25444,7 +25906,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:AP7361C-12E")
-		(at 302.26 215.9 0)
+		(at 294.64 214.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25454,7 +25916,7 @@
 		(dnp no)
 		(uuid "8fbfe803-2a76-4d34-a0cc-8b6c21226ebf")
 		(property "Reference" "U7"
-			(at 302.26 210.82 0)
+			(at 294.64 209.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25464,7 +25926,7 @@
 			)
 		)
 		(property "Value" "AP7361C-33E"
-			(at 302.26 212.598 0)
+			(at 294.64 211.328 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25474,7 +25936,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 302.26 210.185 0)
+			(at 294.64 208.915 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25486,7 +25948,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP7361C.pdf"
-			(at 302.26 217.17 0)
+			(at 294.64 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25497,7 +25959,7 @@
 			)
 		)
 		(property "Description" "1A Low Dropout regulator, positive, 1.2V fixed output, SOT-223"
-			(at 302.26 215.9 0)
+			(at 294.64 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26020,7 +26482,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 373.38 74.93 90)
+		(at 435.61 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26029,8 +26491,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "985a7da7-5683-4ef6-ac20-8c62d75785f3")
-		(property "Reference" "J5"
-			(at 372.11 76.0729 90)
+		(property "Reference" "AUX3_PAD1"
+			(at 434.34 101.4729 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26042,7 +26504,7 @@
 			)
 		)
 		(property "Value" "AUX3_PAD"
-			(at 370.332 76.3269 90)
+			(at 432.562 101.7269 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26053,7 +26515,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 373.38 74.93 0)
+			(at 435.61 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26064,7 +26526,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 373.38 74.93 0)
+			(at 435.61 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26075,7 +26537,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 373.38 74.93 0)
+			(at 435.61 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26091,7 +26553,86 @@
 		(instances
 			(project "colibri-h743-fc"
 				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
-					(reference "J5")
+					(reference "AUX3_PAD1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 447.04 100.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9863f914-ee7a-4cc4-8089-524544f1e598")
+		(property "Reference" "5V_PAD2"
+			(at 445.77 101.4729 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "5V_PAD"
+			(at 445.008 101.7269 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 447.04 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 447.04 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 447.04 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "186da8cb-29a5-4a6f-9988-b643c743970a")
+		)
+		(instances
+			(project "colibri-h743-fc"
+				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
+					(reference "5V_PAD2")
 					(unit 1)
 				)
 			)
@@ -27705,7 +28246,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 313.69 205.74 180)
+		(at 306.07 204.47 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27715,7 +28256,7 @@
 		(dnp no)
 		(uuid "b2335207-617b-4f41-8760-793887d55319")
 		(property "Reference" "#PWR058"
-			(at 313.69 199.39 0)
+			(at 306.07 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27726,7 +28267,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 313.69 202.184 0)
+			(at 306.07 200.914 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27736,7 +28277,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 313.69 205.74 0)
+			(at 306.07 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27747,7 +28288,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 313.69 205.74 0)
+			(at 306.07 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27758,7 +28299,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 313.69 205.74 0)
+			(at 306.07 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27775,6 +28316,96 @@
 			(project "colibri-h743-fc"
 				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
 					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 534.67 74.93 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b31b0e4b-6dcd-44b1-bafd-f9ccfb71aec2")
+		(property "Reference" "D8"
+			(at 536.448 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 536.448 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
+			(at 534.67 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 534.67 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 534.67 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 534.67 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9aa6416a-cdbb-46b0-938a-ff3c43d98f00")
+		)
+		(pin "1"
+			(uuid "1f152ebc-1aee-4f77-90e5-dffd12323501")
+		)
+		(instances
+			(project "colibri-h743-fc"
+				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -28413,85 +29044,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 167.64 215.9 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "be0b66b9-51d1-43f0-a090-229dd7745ce5")
-		(property "Reference" "#PWR024"
-			(at 161.29 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 164.084 215.9 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-					(color 255 255 255 1)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 167.64 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 167.64 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "25a64f04-1580-4e77-80a9-e07efff8feab")
-		)
-		(instances
-			(project "colibri-h743-fc"
-				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
-					(reference "#PWR024")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 381 92.71 270)
 		(unit 1)
 		(body_style 1)
@@ -28651,7 +29203,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 393.7 77.47 90)
+		(at 473.71 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28661,7 +29213,7 @@
 		(dnp no)
 		(uuid "c66c263c-35b4-4bd9-8f2f-6783ba3c5cab")
 		(property "Reference" "3V3_PAD1"
-			(at 392.43 78.6129 90)
+			(at 472.44 101.4729 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28673,7 +29225,7 @@
 			)
 		)
 		(property "Value" "3V3_PAD"
-			(at 391.668 78.8669 90)
+			(at 471.678 101.7269 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28684,7 +29236,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 393.7 77.47 0)
+			(at 473.71 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28695,7 +29247,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 393.7 77.47 0)
+			(at 473.71 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28706,7 +29258,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 393.7 77.47 0)
+			(at 473.71 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28807,7 +29359,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 177.8 226.06 0)
+		(at 176.53 215.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28817,7 +29369,7 @@
 		(dnp no)
 		(uuid "c8ad5bf6-3750-4748-b736-61dc5a2ccc25")
 		(property "Reference" "D1"
-			(at 176.022 220.98 0)
+			(at 174.752 210.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28827,7 +29379,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 176.022 223.52 0)
+			(at 174.752 213.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28837,7 +29389,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder"
-			(at 177.8 226.06 0)
+			(at 176.53 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28848,7 +29400,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 226.06 0)
+			(at 176.53 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28859,7 +29411,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 177.8 226.06 0)
+			(at 176.53 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28870,7 +29422,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 177.8 226.06 0)
+			(at 176.53 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29619,7 +30171,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 378.46 72.39 180)
+		(at 457.2 95.25 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -29629,7 +30181,7 @@
 		(dnp no)
 		(uuid "df92ce48-f9d0-4e9a-8485-f1a2efe0519c")
 		(property "Reference" "#PWR080"
-			(at 378.46 66.04 0)
+			(at 457.2 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29640,7 +30192,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 380.746 71.882 90)
+			(at 459.486 94.742 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29651,7 +30203,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 378.46 72.39 0)
+			(at 457.2 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29662,7 +30214,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 378.46 72.39 0)
+			(at 457.2 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29673,7 +30225,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 378.46 72.39 0)
+			(at 457.2 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29690,6 +30242,85 @@
 			(project "colibri-h743-fc"
 				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
 					(reference "#PWR080")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 440.69 100.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e2350be3-66bc-4d98-a246-3b1097e258d9")
+		(property "Reference" "GND_PAD3"
+			(at 439.42 101.4729 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "GND_PAD"
+			(at 438.658 101.7269 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 440.69 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 440.69 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 440.69 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8728d580-be07-43eb-a152-0f5439db8932")
+		)
+		(instances
+			(project "colibri-h743-fc"
+				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
+					(reference "GND_PAD3")
 					(unit 1)
 				)
 			)
@@ -30494,7 +31125,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 400.05 72.39 180)
+		(at 480.06 95.25 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -30504,7 +31135,7 @@
 		(dnp no)
 		(uuid "f0c31551-bbed-49f8-9185-e4a2dc96c18a")
 		(property "Reference" "#PWR079"
-			(at 400.05 66.04 0)
+			(at 480.06 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30515,7 +31146,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 402.336 71.882 90)
+			(at 482.346 94.742 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30526,7 +31157,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 400.05 72.39 0)
+			(at 480.06 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30537,7 +31168,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 400.05 72.39 0)
+			(at 480.06 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30548,7 +31179,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 400.05 72.39 0)
+			(at 480.06 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30572,7 +31203,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 313.69 208.28 0)
+		(at 306.07 207.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -30582,7 +31213,7 @@
 		(dnp no)
 		(uuid "f21b0bad-85a4-44f0-a6af-c1f08cd84d42")
 		(property "Reference" "C2"
-			(at 318.77 207.264 0)
+			(at 311.15 205.994 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30593,7 +31224,7 @@
 			)
 		)
 		(property "Value" "4.7uF 10v"
-			(at 316.992 208.6673 0)
+			(at 309.372 207.3973 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30604,7 +31235,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 313.69 208.28 0)
+			(at 306.07 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30615,7 +31246,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 313.69 208.28 0)
+			(at 306.07 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30626,7 +31257,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 313.69 208.28 0)
+			(at 306.07 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30653,7 +31284,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 400.05 77.47 90)
+		(at 480.06 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -30663,7 +31294,7 @@
 		(dnp no)
 		(uuid "f2f49093-f445-4c35-9ad6-84bcd7d8c4fb")
 		(property "Reference" "GND_PAD1"
-			(at 398.78 78.6129 90)
+			(at 478.79 101.4729 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30675,7 +31306,7 @@
 			)
 		)
 		(property "Value" "GND_PAD"
-			(at 398.018 78.8669 90)
+			(at 478.028 101.7269 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30686,7 +31317,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 400.05 77.47 0)
+			(at 480.06 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30697,7 +31328,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 400.05 77.47 0)
+			(at 480.06 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30708,7 +31339,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 400.05 77.47 0)
+			(at 480.06 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

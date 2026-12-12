@@ -609,7 +609,7 @@
         "pattern": "3v3"
       },
       {
-        "netclass": "Default",
+        "netclass": "3A",
         "pattern": "Net-(D5-A)"
       },
       {

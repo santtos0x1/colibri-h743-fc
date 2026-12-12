@@ -9577,10 +9577,6 @@
 		(uuid "1bfd179d-6771-4507-8763-276ba7341dbb")
 	)
 	(no_connect
-		(at 175.26 148.59)
-		(uuid "24cbd587-ed1d-4b0a-8908-70b374ed3170")
-	)
-	(no_connect
 		(at 93.98 53.34)
 		(uuid "2940b50d-59b8-46b4-9cda-e26ba117ea43")
 	)
@@ -9639,6 +9635,10 @@
 	(no_connect
 		(at 175.26 138.43)
 		(uuid "98d550e3-0cf9-402b-aadf-c500af7df510")
+	)
+	(no_connect
+		(at 220.98 107.95)
+		(uuid "9d988698-df61-449e-8662-90367fc5ad5d")
 	)
 	(no_connect
 		(at 175.26 125.73)
@@ -13413,18 +13413,6 @@
 		)
 		(uuid "57db7f98-a68a-4f85-8f6b-ec62b0fddd2a")
 	)
-	(label "IMU1_CS"
-		(at 220.98 107.95 0)
-		(effects
-			(font
-				(size 1 1)
-				(italic yes)
-				(color 255 255 255 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "587a6347-91c2-461d-bdf9-37ba4edcb658")
-	)
 	(label "3v3"
 		(at 317.5 215.9 0)
 		(effects
@@ -13987,6 +13975,18 @@
 			(justify right bottom)
 		)
 		(uuid "a401b6e2-bfaf-4200-bef2-6cb9b7a877f5")
+	)
+	(label "IMU1_CS"
+		(at 175.26 148.59 180)
+		(effects
+			(font
+				(size 1 1)
+				(italic yes)
+				(color 255 255 255 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "a98935c8-754b-41c2-a686-62a850613e9f")
 	)
 	(label "USB_DP_MCU"
 		(at 220.98 95.25 0)

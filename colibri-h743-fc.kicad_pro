@@ -78,7 +78,11 @@
       ],
       "drc_exclusions": [
         [
-          "lib_footprint_mismatch|139050000|71362700|596106a7-afc9-4a37-a8c0-69abaf754de2|00000000-0000-0000-0000-000000000000",
+          "lib_footprint_mismatch|124979600|72282500|d42d4eea-66ca-45c7-a1fc-fcb478088a70|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|135100000|85037700|596106a7-afc9-4a37-a8c0-69abaf754de2|00000000-0000-0000-0000-000000000000",
           ""
         ]
       ],
@@ -294,6 +298,14 @@
       ],
       [
         "lib_symbol_issues|3048000|1257300|dd162f50-c795-4ed8-87d6-e69600cf216c|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
+        "lib_symbol_issues|3048000|1282700|975e1d34-68ac-4c8e-94d7-de1d352a5035|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
+        "lib_symbol_issues|4483100|330200|dd162f50-c795-4ed8-87d6-e69600cf216c|00000000-0000-0000-0000-000000000000|||",
         ""
       ],
       [
@@ -784,7 +796,7 @@
         "uuid": "f766ece3-5868-432b-be4f-4040be78a5bc"
       }
     ],
-    "used_designators": "#FLG5,#PWR60,#PWR71-78,AUX1_PAD1,AUX2_PAD1,C37-43,D4,D6,I2C4_CONN2,J3-5,L3,R25,R29-33,SWD_CONN1,U9",
+    "used_designators": "#FLG5,#PWR60,#PWR71-80,3V3_PAD1,5V_PAD1,9V_PAD1-2,AUX1_PAD1,AUX2_PAD1,C37-43,D4,D6,GND_PAD1-2,I2C4_CONN2,J3-6,L3,R25,R29-33,SWD_CONN1,U9",
     "variants": []
   },
   "sheets": [

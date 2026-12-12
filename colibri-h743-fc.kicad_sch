@@ -305,6 +305,146 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_01x01_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01_Pin"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x01_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x03_Pin"
 			(pin_names
 				(offset 1.016)
@@ -9641,6 +9781,10 @@
 		(uuid "9d988698-df61-449e-8662-90367fc5ad5d")
 	)
 	(no_connect
+		(at 220.98 102.87)
+		(uuid "a574de9d-6a20-4dc9-bfff-35e5a2700694")
+	)
+	(no_connect
 		(at 175.26 125.73)
 		(uuid "b1355b1b-f05e-4c4b-a851-6d158fbeed70")
 	)
@@ -11160,6 +11304,16 @@
 	)
 	(wire
 		(pts
+			(xy 388.62 72.39) (xy 388.62 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "817eeba3-a400-472f-b7db-672a8c1df948")
+	)
+	(wire
+		(pts
 			(xy 523.24 138.43) (xy 523.24 139.7)
 		)
 		(stroke
@@ -11670,16 +11824,6 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 71.12) (xy 364.49 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "adcdb6da-8cee-4da0-8996-b384a338bd6a")
-	)
-	(wire
-		(pts
 			(xy 170.18 82.55) (xy 175.26 82.55)
 		)
 		(stroke
@@ -11777,6 +11921,16 @@
 			(type default)
 		)
 		(uuid "b2eb9486-a4db-4c1d-9667-472beb06c7b5")
+	)
+	(wire
+		(pts
+			(xy 382.27 73.66) (xy 382.27 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3053eec-f1c7-48d3-b373-6bcc36d5f0fc")
 	)
 	(wire
 		(pts
@@ -11937,16 +12091,6 @@
 			(type default)
 		)
 		(uuid "ba5f3f78-5ac5-49f9-818b-4f90dbcb2c61")
-	)
-	(wire
-		(pts
-			(xy 367.03 68.58) (xy 367.03 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb937d1f-96d5-41d5-94d8-e42a93a67ba2")
 	)
 	(wire
 		(pts
@@ -12838,6 +12982,18 @@
 		)
 		(uuid "1201dfbb-222f-4d3e-a266-04579f12d643")
 	)
+	(label "TIM1_CH3"
+		(at 388.62 72.39 180)
+		(effects
+			(font
+				(size 1 1)
+				(italic yes)
+				(color 255 255 255 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "13d8fedc-30cf-4dea-81e2-3fc90b7127cc")
+	)
 	(label "3v3"
 		(at 389.89 30.48 0)
 		(effects
@@ -13401,18 +13557,6 @@
 		)
 		(uuid "5769d708-c402-4112-8849-67bd6686a334")
 	)
-	(label "TIM4_CH3"
-		(at 361.95 73.66 180)
-		(effects
-			(font
-				(size 1 1)
-				(italic yes)
-				(color 255 255 255 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "57db7f98-a68a-4f85-8f6b-ec62b0fddd2a")
-	)
 	(label "3v3"
 		(at 317.5 215.9 0)
 		(effects
@@ -13772,6 +13916,18 @@
 		)
 		(uuid "88f6501b-aea4-4fc3-a5be-1cebc2711a9a")
 	)
+	(label "TIM4_CH4"
+		(at 382.27 73.66 180)
+		(effects
+			(font
+				(size 1 1)
+				(italic yes)
+				(color 255 255 255 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "8c1d12c3-f07e-4cde-9160-f8b9a2c1b918")
+	)
 	(label "SWD"
 		(at 220.98 97.79 0)
 		(effects
@@ -13880,18 +14036,6 @@
 		)
 		(uuid "9aac8d3f-1969-4406-9a1f-2f87e42037b0")
 	)
-	(label "SWCLK"
-		(at 220.98 102.87 0)
-		(effects
-			(font
-				(size 1 1)
-				(italic yes)
-				(color 255 255 255 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "9c8ad0ae-e55e-4573-a58c-41094bd56fe3")
-	)
 	(label "DAT2"
 		(at 392.43 33.02 0)
 		(effects
@@ -13915,18 +14059,6 @@
 			(justify left bottom)
 		)
 		(uuid "9ea762c7-1f09-4936-b778-fb845115140a")
-	)
-	(label "TIM4_CH4"
-		(at 364.49 71.12 180)
-		(effects
-			(font
-				(size 1 1)
-				(italic yes)
-				(color 255 255 255 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "a014848c-e1ae-47a4-9b69-b8f422a6fe25")
 	)
 	(label "USART1_RX"
 		(at 300.99 86.36 180)
@@ -14046,6 +14178,18 @@
 			(justify left bottom)
 		)
 		(uuid "b03569b9-72c4-42ad-899d-f8cb99041b87")
+	)
+	(label "TIM4_CH3"
+		(at 375.92 74.93 180)
+		(effects
+			(font
+				(size 1 1)
+				(italic yes)
+				(color 255 255 255 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "b2543664-0d35-47e3-aec3-6b6008b0a78f")
 	)
 	(label "5V"
 		(at 276.86 74.93 180)
@@ -14190,18 +14334,6 @@
 			(justify right bottom)
 		)
 		(uuid "c2663392-cf22-4491-8cf0-b39446772d66")
-	)
-	(label "TIM1_CH3"
-		(at 367.03 68.58 180)
-		(effects
-			(font
-				(size 1 1)
-				(italic yes)
-				(color 255 255 255 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "c2a6ff30-b1e1-407f-9cf2-9f892e80e09d")
 	)
 	(label "SWCLK"
 		(at 327.66 88.9 180)
@@ -15527,6 +15659,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 382.27 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "09e6ef58-7ed8-4c72-aebc-b4c2fb1f6128")
+		(property "Reference" "AUX2_PAD"
+			(at 381 81.1529 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "AUX2_PAD"
+			(at 379.222 81.4069 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 382.27 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 382.27 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 382.27 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d8ab66fb-2e14-4676-aff5-d8cfc67cd598")
+		)
+		(instances
+			(project "colibri-h743-fc"
+				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
+					(reference "AUX2_PAD")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
 		(at 311.15 101.6 90)
 		(unit 1)
@@ -16006,89 +16217,6 @@
 			(project "colibri-h743-fc"
 				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
 					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 364.49 78.74 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "105aa447-4328-4da3-bd5c-31c06bd8b56e")
-		(property "Reference" "AUX_PWM_CONN1"
-			(at 365.252 80.264 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Value" "AUX_PWM_CONN"
-			(at 365.76 81.788 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal"
-			(at 364.49 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 364.49 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 364.49 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1bdca09a-3913-4051-b173-22f7f36c1a5b")
-		)
-		(pin "2"
-			(uuid "644d0051-c116-4ac0-b71b-44e0b88bea22")
-		)
-		(pin "3"
-			(uuid "59aea9f8-28b1-4970-affd-cf1ac71a73ac")
-		)
-		(instances
-			(project "colibri-h743-fc"
-				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
-					(reference "AUX_PWM_CONN1")
 					(unit 1)
 				)
 			)
@@ -17169,6 +17297,85 @@
 			(project "colibri-h743-fc"
 				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
 					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 375.92 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1c688879-a766-407a-b50c-bdd67d98ea1d")
+		(property "Reference" "AUX1_PAD"
+			(at 374.65 81.1529 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "AUX1_PAD"
+			(at 372.872 81.4069 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 375.92 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 375.92 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 375.92 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ce2e061-6e21-4bd9-9f92-5d318d0753cd")
+		)
+		(instances
+			(project "colibri-h743-fc"
+				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
+					(reference "AUX1_PAD")
 					(unit 1)
 				)
 			)
@@ -25532,6 +25739,85 @@
 			(project "colibri-h743-fc"
 				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
 					(reference "#PWR077")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 388.62 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "985a7da7-5683-4ef6-ac20-8c62d75785f3")
+		(property "Reference" "J5"
+			(at 387.35 81.1529 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "AUX3_PAD"
+			(at 385.572 81.4069 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 388.62 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 388.62 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d3a6a86-d6d1-4544-b5f4-c8d3e9e3bc14")
+		)
+		(instances
+			(project "colibri-h743-fc"
+				(path "/f766ece3-5868-432b-be4f-4040be78a5bc"
+					(reference "J5")
 					(unit 1)
 				)
 			)

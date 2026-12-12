@@ -784,7 +784,7 @@
         "uuid": "f766ece3-5868-432b-be4f-4040be78a5bc"
       }
     ],
-    "used_designators": "#FLG5,#PWR60,#PWR71-78,C37-43,D4,D6,I2C4_CONN2,L3,R25,R29-33,SWD_CONN1,U9",
+    "used_designators": "#FLG5,#PWR60,#PWR71-78,AUX1_PAD1,AUX2_PAD1,C37-43,D4,D6,I2C4_CONN2,J3-5,L3,R25,R29-33,SWD_CONN1,U9",
     "variants": []
   },
   "sheets": [

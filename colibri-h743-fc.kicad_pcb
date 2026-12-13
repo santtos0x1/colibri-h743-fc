@@ -3698,7 +3698,7 @@
 				)
 			)
 		)
-		(property "Value" "10uH 4A"
+		(property "Value" "6u8H 4A"
 			(at 0 4.45 0)
 			(layer "F.Fab")
 			(uuid "a4646d88-e4f5-473c-81e9-c142f71a57bf")
@@ -14090,6 +14090,7 @@
 		(property "Reference" "C16"
 			(at 0 1.16 90)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "70f11a99-a786-46ae-b8d0-a36e8430cb95")
 			(effects
 				(font
@@ -21465,6 +21466,7 @@
 		(property "Reference" "C18"
 			(at 0 1.16 90)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "1c990a5b-abea-4f1f-8bc5-2cbf77b09ec0")
 			(effects
 				(font
@@ -25512,6 +25514,7 @@
 		(property "Reference" "C17"
 			(at 0 1.68 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "49ef422c-07b6-4d3c-8327-60e77ab42ee0")
 			(effects
 				(font
@@ -27107,6 +27110,7 @@
 		(property "Reference" "C23"
 			(at 0 1.16 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "72414177-1070-4fe5-9fce-00e2814a3b58")
 			(effects
 				(font

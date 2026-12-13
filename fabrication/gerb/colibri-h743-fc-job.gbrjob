@@ -3,13 +3,13 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "9.0.2+dfsg-1"
+      "Version": "10.0.8"
     },
-    "CreationDate": "2026-12-09T21:37:36-03:00"
+    "CreationDate": "2026-12-13T15:47:46-03:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
-      "Name": "colibri-h743-fc-v1",
+      "Name": "colibri-h743-fc",
       "GUID": "636f6c69-6272-4692-9d68-3734332d6663",
       "Revision": "rev?"
     },
@@ -26,74 +26,74 @@
       "Layers": "Outer",
       "PadToPad": 0.125,
       "PadToTrack": 0.125,
-      "TrackToTrack": -0.0,
+      "TrackToTrack": 0.125,
       "MinLineWidth": 0.2,
       "TrackToRegion": 0.5,
       "RegionToRegion": 0.5
     },
     {
       "Layers": "Inner",
-      "PadToPad": 0.125,
-      "PadToTrack": 0.125,
-      "TrackToTrack": -0.0,
+      "PadToPad": 0.0,
+      "PadToTrack": 0.0,
+      "TrackToTrack": 0.125,
       "MinLineWidth": 0.8,
-      "TrackToRegion": 0.5,
-      "RegionToRegion": 0.5
+      "TrackToRegion": 0.2,
+      "RegionToRegion": 0.2
     }
   ],
   "FilesAttributes": [
     {
-      "Path": "colibri-h743-fc-v1-F_Cu.gbr",
+      "Path": "colibri-h743-fc-F_Cu.gbr",
       "FileFunction": "Copper,L1,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "colibri-h743-fc-v1-GND.gbr",
-      "FileFunction": "Copper,L5,Inr",
+      "Path": "colibri-h743-fc-GND.gbr",
+      "FileFunction": "Copper,L2,Inr",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "colibri-h743-fc-v1-PWR.gbr",
-      "FileFunction": "Copper,L7,Inr",
+      "Path": "colibri-h743-fc-PWR.gbr",
+      "FileFunction": "Copper,L3,Inr",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "colibri-h743-fc-v1-B_Cu.gbr",
+      "Path": "colibri-h743-fc-B_Cu.gbr",
       "FileFunction": "Copper,L4,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "colibri-h743-fc-v1-F_Paste.gbr",
+      "Path": "colibri-h743-fc-F_Paste.gbr",
       "FileFunction": "SolderPaste,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "colibri-h743-fc-v1-B_Paste.gbr",
+      "Path": "colibri-h743-fc-B_Paste.gbr",
       "FileFunction": "SolderPaste,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "colibri-h743-fc-v1-F_Silkscreen.gbr",
+      "Path": "colibri-h743-fc-F_Silkscreen.gbr",
       "FileFunction": "Legend,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "colibri-h743-fc-v1-B_Silkscreen.gbr",
+      "Path": "colibri-h743-fc-B_Silkscreen.gbr",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "colibri-h743-fc-v1-F_Mask.gbr",
+      "Path": "colibri-h743-fc-F_Mask.gbr",
       "FileFunction": "SolderMask,Top",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "colibri-h743-fc-v1-B_Mask.gbr",
+      "Path": "colibri-h743-fc-B_Mask.gbr",
       "FileFunction": "SolderMask,Bot",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "colibri-h743-fc-v1-Edge_Cuts.gbr",
+      "Path": "colibri-h743-fc-Edge_Cuts.gbr",
       "FileFunction": "Profile",
       "FilePolarity": "Positive"
     }

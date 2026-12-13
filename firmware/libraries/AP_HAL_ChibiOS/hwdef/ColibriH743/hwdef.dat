@@ -1,115 +1,179 @@
-# hw definition file for processing by chibios_pins.py
-# for Colibri H743 (STM32H743VIT6 - LQFP100)
+# ============================================================
+# Colibri H743 Flight Controller
+# STM32H743VIT6 - LQFP100
+# Hardware revision: V2.0 (schematic dated 2026-12-10)
+# ============================================================
 
-# MCU class and specific type
+# MCU
 MCU STM32H7xx STM32H743xx
 
-# Custom Board ID for Colibri H743 -> 10210
+# Board identification
 APJ_BOARD_ID 10210
 
-# Crystal frequency (HSE = 8 MHz)
+# Clock
 OSCILLATOR_HZ 8000000
-
 FLASH_SIZE_KB 2048
-
-# Bootloader takes first 128 KB sector
 FLASH_RESERVE_START_KB 128
+MCU_CLOCKRATE_MHZ 480
 
 # ChibiOS system timer
 STM32_ST_USE_TIMER 12
 define CH_CFG_ST_RESOLUTION 16
 
+# ============================================================
 # USB OTG FS
-PA9  OTG_FS_VBUS OTG1
-PA11 OTG_FS_DM   OTG1
-PA12 OTG_FS_DP   OTG1
+# ============================================================
 
-# SWD Debug
+# PA9 = USB_VBUS_OUT (VBUS through R26/R27 divider)
+PA9  VBUS INPUT OPENDRAIN
+PA11 OTG_FS_DM OTG1
+PA12 OTG_FS_DP OTG1
+
+# ============================================================
+# SWD DEBUG
+# ============================================================
+
 PA13 JTMS-SWDIO SWD
 PA14 JTCK-SWCLK SWD
 
-# SPI1 (IMU1 + Barometer LPS22DF)
-PA5 SPI1_SCK  SPI1
+# ============================================================
+# SPI1 - IMU2 + BAROMETER (shared bus)
+# ============================================================
+
+PA5 SPI1_SCK SPI1
 PA6 SPI1_MISO SPI1
 PA7 SPI1_MOSI SPI1
-PB0 IMU1_CS   CS
-PB2 BARO_CS   CS
 
-# SPI4 (IMU2)
-PB3 SPI3_SCK  SPI3
+PB1 IMU2_CS CS
+PB2 BARO_CS CS
+
+# ============================================================
+# SPI3 - IMU1
+# ============================================================
+
+PB3 SPI3_SCK SPI3
 PB4 SPI3_MISO SPI3
 PB5 SPI3_MOSI SPI3
-PB1 IMU2_CS   CS
 
-# SPI3 (External SPI / Optical Flow / Mag)
-PE12 SPI4_SCK  SPI4
-PE13 SPI4_MISO SPI4
-PE14 SPI4_MOSI SPI4
-PE11 EXT_CS1   CS
+PD7 IMU1_CS CS
 
-# Two I2C buses
+# The IMU INT1/INT2 pins are NOT routed to the MCU in V2.0
+# (INT1 unconnected, INT2 tied to GND), so no DRDY pins here.
+
+# ============================================================
+# I2C
+# ============================================================
+
 I2C_ORDER I2C1 I2C4
 
-# I2C1 (External Compass / Airspeed)
+# GPSCOMPASS_CONN_UART8_I2C1 (4.7k pull-ups to 3v3)
 PB8 I2C1_SCL I2C1
 PB9 I2C1_SDA I2C1
 
-# I2C4 (Internal / Auxiliary I2C)
+# I2C4_CONN1 (4.7k pull-ups to 3v3)
 PD12 I2C4_SCL I2C4
 PD13 I2C4_SDA I2C4
 
-# ADC3 (PC2_C = ADC3_INP0, PC3_C = ADC3_INP1)
+# ============================================================
+# ADC / BATTERY MONITOR
+# ============================================================
+
+# PC2_C: VBAT = 4S through R11 (10k) / R12 (1k) divider, 100 nF filter
+# PC3_C: CURR_ADC from the 4-in-1 ESC, R24 (1k) series + 100 nF filter,
+#        NO divider: the ESC current output must not exceed 3.3 V
 PC2_C BATT_VOLTAGE_SENS ADC3 SCALE(1)
 PC3_C BATT_CURRENT_SENS ADC3 SCALE(1)
 
 define HAL_BATT_MONITOR_DEFAULT 4
-define HAL_BATT_VOLT_PIN 0
-define HAL_BATT_CURR_PIN 1
 define HAL_BATT_VOLT_SCALE 11.0
-define HAL_BATT_CURR_SCALE 40.0
 
-# Status LED (PD0)
-define AP_NOTIFY_GPIO_LED_1_ENABLED 1
+# Current scale (A/V) depends on the ESC current sensor.
+# Take it from the ESC datasheet and calibrate with a known load.
+# define HAL_BATT_CURR_SCALE 40.0
+
+# ============================================================
+# STATUS LED
+# ============================================================
+
+# PD0 -> R10 (330R) -> D1 -> GND : active HIGH
 PD0 LED0 OUTPUT LOW GPIO(81)
+
 define HAL_GPIO_A_LED_PIN 81
+define AP_NOTIFY_GPIO_LED_1_ENABLED 1
 
-# Order of Serial Ports (SERIAL0 = USB, SERIAL1..6 = UARTs)
-SERIAL_ORDER OTG1 UART4 USART3 USART1 USART6 UART7 UART8
+# ============================================================
+# UART ORDER
+# SERIAL0 = USB
+# SERIAL1 = UART4   TEL1_CONNN_UART4       (MAVLink)
+# SERIAL2 = UART7   TEL2_CONN_UART7        (MAVLink)
+# SERIAL3 = UART8   GPSCOMPASS_CONN        (GPS)
+# SERIAL4 = USART3  CONN_USART3            (spare / 2nd GPS)
+# SERIAL5 = USART6  RC_CONN_USART6         (set SERIAL5_PROTOCOL = 23, RCIN)
+# SERIAL6 = USART1  CONN_USART1, 9 V on pin 1 (VTX / camera, MSP DisplayPort)
+# SERIAL7 = USART2  RX only, ESC telemetry (set SERIAL7_PROTOCOL = 16)
+# ============================================================
 
-# SERIAL1 - UART4 (TELEM1)
+SERIAL_ORDER OTG1 UART4 UART7 UART8 USART3 USART6 USART1 USART2
+
+# TEL1 - UART4
 PA0 UART4_TX UART4
 PA1 UART4_RX UART4
 
-# SERIAL2 - USART3 (Spare)
-PB10 USART3_TX USART3
-PB11 USART3_RX USART3
-
-# SERIAL3 - USART1 (Spare / Companion)
-PB14 USART1_TX USART1
-PB15 USART1_RX USART1
-
-# SERIAL4 - USART6 (RC Input - CRSF/ELRS/SBUS)
-PC6 USART6_TX USART6
-PC7 USART6_RX USART6
-
-# SERIAL5 - UART7 (TELEM2 / ESC Telemetry)
+# TEL2 - UART7
 PE8 UART7_TX UART7
 PE7 UART7_RX UART7
 
-# SERIAL6 - UART8 (GPS)
+# GPS - UART8
 PE1 UART8_TX UART8
 PE0 UART8_RX UART8
 
-# Motors / PWM / DShot Outputs
-PA8 TIM1_CH1  TIM1  PWM(1) GPIO(67)
-PB6 TIM4_CH1  TIM4  PWM(2) GPIO(92)
-PA2 TIM5_CH3  TIM5  PWM(3) GPIO(24)
-PA3 TIM5_CH4  TIM5  PWM(4) GPIO(25)
+# Spare - USART3
+PB10 USART3_TX USART3
+PB11 USART3_RX USART3
 
-# Optional 5th PWM / Beeper / LED output on PB7 (TIM17_CH1N)
-PB7 TIM17_CH1N TIM17 PWM(5) GPIO(93)
+# RC input - USART6
+PC6 USART6_TX USART6
+PC7 USART6_RX USART6
 
-# microSD Support (SDMMC1 4-bit)
+# VTX / camera - USART1 (connector pin 1 carries 9 V)
+PB14 USART1_TX USART1
+PB15 USART1_RX USART1
+
+# ESC telemetry (4-in-1 connector pin 7) - USART2, RX only (PD5 not connected)
+PD6 USART2_RX USART2
+
+# ============================================================
+# CAN - FDCAN2 (MCP2562-H-MF transceiver)
+# ============================================================
+
+PB12 CAN2_RX CAN2
+PB13 CAN2_TX CAN2
+
+CAN_ORDER 2
+
+# ============================================================
+# PWM OUTPUTS
+# ============================================================
+
+# 4-in-1 ESC connector (PWM_CONN1): M1..M4
+PA8  TIM1_CH1 TIM1 PWM(1) GPIO(50)
+PB6  TIM4_CH1 TIM4 PWM(2) GPIO(51)
+PA3  TIM5_CH4 TIM5 PWM(3) GPIO(52)
+PA2  TIM5_CH3 TIM5 PWM(4) GPIO(53)
+
+# Auxiliary motor pads
+PD14 TIM4_CH3 TIM4 PWM(5) GPIO(54)    # AUX1_PAD
+PD15 TIM4_CH4 TIM4 PWM(6) GPIO(55)    # AUX2_PAD
+PA10 TIM1_CH3 TIM1 PWM(7) GPIO(56)    # AUX3_PAD
+
+# Servo pad (TIM17 is alone in its group, so it can run at 50 Hz
+# while the motors on TIM1/TIM4/TIM5 use DShot)
+PB7  TIM17_CH1 TIM17 PWM(8) GPIO(57)  # SERVO_PAD
+
+# ============================================================
+# MICROSD - SDMMC1 4-BIT
+# ============================================================
+
 PC8  SDMMC1_D0  SDMMC1
 PC9  SDMMC1_D1  SDMMC1
 PC10 SDMMC1_D2  SDMMC1
@@ -117,35 +181,59 @@ PC11 SDMMC1_D3  SDMMC1
 PC12 SDMMC1_CK  SDMMC1
 PD2  SDMMC1_CMD SDMMC1
 
-DMA_PRIORITY S*
-DMA_NOSHARE SPI1* SPI3* SPI4*
+define HAL_OS_FATFS_IO 1
 
-# Internal Flash Parameter Storage (last 2 sectors of 128 KB)
+# ============================================================
+# DMA
+# ============================================================
+
+DMA_PRIORITY S*
+DMA_NOSHARE SPI1* SPI3*
+
+# ============================================================
+# FLASH STORAGE
+# STM32H743 - 128 KB sectors
+# ============================================================
+
 define HAL_STORAGE_SIZE 32768
 STORAGE_FLASH_PAGE 14
 
-# SPI Devices
-# Note: icm42688 driver in Invensensev3 auto-detects IIM-42652 and ICM-42688-P
-SPIDEV icm42688_1  SPI1 DEVID1 IMU1_CS MODE3 2*MHZ 16*MHZ
-SPIDEV lps22df     SPI1 DEVID2 BARO_CS MODE3 1*MHZ 10*MHZ
-SPIDEV icm42688_2  SPI4 DEVID1 IMU2_CS MODE3 2*MHZ 16*MHZ
-SPIDEV pixartflow  SPI3 DEVID1 EXT_CS1 MODE3 2*MHZ  2*MHZ
+# ============================================================
+# SPI DEVICES
+# ============================================================
 
-# Sensors
-IMU Invensensev3 SPI:icm42688_1 ROTATION_ROLL_180_YAW_270
-IMU Invensensev3 SPI:icm42688_2 ROTATION_NONE
+SPIDEV iim42652_1 SPI3 DEVID1 IMU1_CS MODE3 2*MHZ 16*MHZ
+SPIDEV iim42652_2 SPI1 DEVID1 IMU2_CS MODE3 2*MHZ 16*MHZ
+
+SPIDEV lps22df SPI1 DEVID2 BARO_CS MODE3 1*MHZ 10*MHZ
+
+# ============================================================
+# SENSOR CONFIGURATION
+# ============================================================
+
+# Check the rotation of each IMU against the assembled board.
+IMU Invensensev3 SPI:iim42652_1 ROTATION_NONE
+IMU Invensensev3 SPI:iim42652_2 ROTATION_NONE
+
+# VERIFY: the LPS22DF (WHO_AM_I 0xB4) has a different register map
+# from the LPS22HB/LPS22H. Check that your ArduPilot tree has a driver
+# for it; otherwise this line will not detect the barometer.
 BARO LPS22H SPI:lps22df
 
 define HAL_DEFAULT_INS_FAST_SAMPLE 1
 
-# External Compass Probing on I2C
-define ALLOW_ARM_NO_COMPASS
+# ============================================================
+# EXTERNAL COMPASS
+# ============================================================
+
 define AP_COMPASS_PROBING_ENABLED 1
 define HAL_I2C_INTERNAL_MASK 0
 define HAL_COMPASS_AUTO_ROT_DEFAULT 2
 
-# FatFS microSD logging
-define HAL_OS_FATFS_IO 1
+define ALLOW_ARM_NO_COMPASS
 
-# Build ABIN for flash-from-bootloader support
+# ============================================================
+# BUILD
+# ============================================================
+
 env BUILD_ABIN True
